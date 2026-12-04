@@ -1,0 +1,65 @@
+# Local review notes — never commit
+user_comments.md
+local/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# PDF build intermediates
+build/
+dist/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.dvi
+*.nav
+*.snm
+*.vrb
+
+# Generated survey data — never commit respondent data
+data/
+responses/
+*.csv
+!sources/*.csv
+
+# Keep the published PDF
+!policy_brief_draft.pdf

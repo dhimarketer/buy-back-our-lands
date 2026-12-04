@@ -1,0 +1,89 @@
+# Buy Back Our Lands
+
+**A 33-Year Lease Limit, an Open Land Register and a Fair Deal for Investors**
+
+An independent public policy brief on Maldivian land tenure, foreign leases, the open land register, inheritance and the land holding tax. Written for citizens, island councils, parliamentarians, officials, journalists and investors.
+
+## Status
+
+**Public brief — Version 1.1 (5 December 2026).** A plain-language rewrite for lay readers and politicians. It is not government policy and not legal advice. Figures are either sourced (Annex D), recorded as reported, or labelled as planning assumptions. Legal drafting instructions are in Annex B and model clauses in Annex C; counsel must review them before use.
+
+This version adds a short introduction, a reader's guide, "What this means for you" and "Questions people ask", and regroups the twelve measures under seven actions. The facts and proposals are unchanged from v1.0.
+
+## The seven actions
+
+1. **A 33-year limit on foreign leases, and no reset.** Change the Constitution, ban every reset device, add a referendum lock, cancel only the years beyond 33, and refund the documented extension premium.
+2. **Open the land register and audit who owns what.** Publish every parcel, owner, beneficial owner, lease term, rent, transfer and dispute. Require a multiple-holding declaration and audit every 99-year lease since 2015.
+3. **Make land deals public and competitive.** Public tender, independent valuation, contract published before signature, no free land, no side letters, no resets, no share-sale tricks.
+4. **Treat investors fairly.** A Lease Conversion Facility, mortgage protection, cash/bond/rent-credit refunds, compensation for buildings at expiry, and a 33-year lease that banks can finance.
+5. **Make land pay, and make hoarding expensive.** Competitive rent, revenue share, resale levy and land-value capture. One tax-free primary residence per household; a progressive holding tax on additional homes; a build-or-return rule for vacant state land; relief for farms, family land and hardship cases.
+6. **Use one inheritance rule for every lease.** Inheritance transfers the remaining term, never a new term. A citizen heir, or a Maldivian-controlled entity. A resort heir inherits the shares and the remaining lease; an active farming heir gets a first right to renew.
+7. **A referee, community protection and enforcement.** A National Land Commission, a 30-year lease-expiry calendar, Majlis approval for large leases, community consent and public access, and real penalties for unlawful extension, fronting and bribery.
+
+The full brief sets out twelve specific measures (M1–M12) under these seven actions.
+
+## What the brief deliberately does not propose
+
+- A ban on foreign investment, tourism, resorts or foreign residents.
+- Expropriation of resorts without compensation.
+- Cancellation of citizen home plots, citizen freehold or lawful inheritance.
+- A ban on owning more than one home. The holding tax makes hoarding expensive; it does not make ownership illegal.
+- A nationality-based or religion-based rule. The rules are about control, conduct and terms.
+- Retroactive criminal liability.
+- A claim that every foreign project is bad or that the Maldives should close its economy.
+- A promise that the constitutional amendment will pass. The brief sets out an ordinary-law fallback and is honest about its limits.
+
+## Contents
+
+| File | Description |
+|---|---|
+| `policy_brief_draft.md` | The full brief: introduction, executive summary, reader's guide, seven actions, what it means for you, questions people ask, transition, costs, risks, monitoring, first 100 days, evidence ledger, legal drafting instructions, model clauses and sources |
+| `policy_brief_draft.pdf` | Print-ready A4 PDF of the brief |
+| `evidence_ledger.md` | Standalone evidence ledger with claim-by-claim tags, sources and verification requests |
+| `sources/sources.csv` | Machine-readable source list |
+| `build_pdf.py` | Build script for the PDF (requires `wkhtmltopdf` and `markdown-it-py`) |
+| `LICENSE` | Creative Commons Attribution 4.0 International |
+| `user_comments.md` | Owner's local review comments. **Gitignored; not part of the published brief.** |
+
+## Key sources
+
+- Constitution of the Republic of Maldives, Articles 40, 251 and 261–264
+- Maldivian Land Act 2002 (Act No. 1/2002)
+- Tourism Act 1999 (Law No. 2/99) and the 2015, 2025 and 2026 amendments
+- Real Estate Business Bill 2026, as reported by Atoll Times, Maldives Insight and Mihaaru
+- Maldives Independent, The Diplomat, MV+, Maldives Insight, Atoll Times, Hotelier Maldives, Good Morning Maldives and Mihaaru
+- Comparative law: Thailand, China, Malaysia, Singapore, Canberra and Hong Kong
+
+Full source list and URLs: Annex D of the brief and `sources/sources.csv`.
+
+## Known gaps before "final"
+
+- The Ras Malé/Eagle Hills agreement has not been published. The brief uses reported terms and says so.
+- The Real Estate Business Bill was not available in full. Read the bill text and committee amendments before quoting clause numbers.
+- The 54-resort list, the extension fees and the payment dates need a lease-by-lease audit.
+- The exact original resort lease term is disputed in public memory. The published 1999 Act says 25/35/50 years; public debate often says 33. The brief flags this and uses 33 as the proposed cap.
+- The 10 per cent state share in the Real Estate Bill is reported as a land premium by Atoll Times and as 10 per cent of net income by Mihaaru. The definitions must be reconciled.
+- Counsel's opinion is needed on Article 40, the Tourism Act, the Land Act, inheritance, the tax, data protection and investment treaties.
+- The agricultural land statutes and island-council practice need to be mapped before drafting the inheritance and farmland clauses.
+- The valuation methodology, the register data specification and the local-referendum rules need to be obtained.
+
+## How to use this repository
+
+- Read `policy_brief_draft.md` for the full brief.
+- Read `policy_brief_draft.pdf` for the print version.
+- Read `evidence_ledger.md` for the claim-by-claim sources and verification requests.
+- Read `sources/sources.csv` for the source list in a spreadsheet.
+- Run `python3 build_pdf.py` to rebuild the PDF. The script requires `wkhtmltopdf` and `markdown-it-py`.
+- The owner's review comments are kept in `user_comments.md`, which is gitignored and must not be published.
+
+## Contributing
+
+Comments, corrections and additional sources are welcome. The brief is a living document and will be revised as the bill, the contracts and the lease data become public. Substantive corrections increment the version number; there are no silent edits.
+
+## License
+
+Unless otherwise stated, the text in this repository is released under the [Creative Commons Attribution 4.0 International License](LICENSE) (CC BY 4.0). You may share and adapt the material for any purpose, including commercially, provided you give appropriate credit and indicate any changes. Third-party material quoted or cited remains under its own terms.
+
+## Disclaimer
+
+This is an independent policy brief. It is not endorsed by the Government of Maldives, the People's Majlis, any political party, island council, developer, investor, or any other agency. It is not legal advice. The legal drafting instructions and model clauses are for public discussion and must be reviewed by counsel.
