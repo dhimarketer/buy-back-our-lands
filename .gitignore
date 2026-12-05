@@ -58,6 +58,8 @@ dist/
 # Generated survey data — never commit respondent data
 data/
 responses/
+surveys/responses/
+surveys/data/
 *.csv
 !sources/*.csv
 

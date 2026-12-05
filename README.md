@@ -8,7 +8,7 @@ An independent public policy brief on Maldivian land tenure, foreign leases, the
 
 **Public brief — Version 1.2 (5 December 2026).** A plain-language brief for lay readers and politicians, revised after a detailed peer review. It is not government policy and not legal advice. Figures are either sourced (Annex D), recorded as reported, or labelled as planning assumptions. Legal drafting instructions are in Annex B and model clauses in Annex C; counsel must review them before use.
 
-This version fixes the renewal doctrine, defines the "original grant", adds the cost of buying back the land (Section 9A), corrects the refund class and extension-fee schedule, updates the constitutional drafting for the 2024 Sixth Amendment, and reframes the first 100 days as a campaign plan.
+This version fixes the renewal doctrine, defines the "original grant", adds the cost of buying back the land (Section 9A), corrects the refund class and extension-fee schedule, updates the constitutional drafting for the 2024 Sixth Amendment, and reframes the first 100 days as a campaign plan. The survey pack (v1.0) adds a core public questionnaire, modules for landowners, farmers, resort workers and investors, a council interview guide, plain-text WhatsApp versions and a Google Form builder.
 
 ## The seven actions
 
@@ -41,7 +41,20 @@ The full brief sets out twelve specific measures (M1–M12) under these seven ac
 | `policy_brief_draft.pdf` | Print-ready A4 PDF of the brief |
 | `evidence_ledger.md` | Standalone evidence ledger with claim-by-claim tags, sources and verification requests |
 | `sources/sources.csv` | Machine-readable source list |
-| `build_pdf.py` | Build script for the PDF (requires `wkhtmltopdf` and `markdown-it-py`) |
+| `build_pdf.py` | Build script for the main PDF (requires `wkhtmltopdf` and `markdown-it-py`) |
+| `surveys/README.md` | Survey pack index and data-handling notes |
+| `surveys/survey_programme.md` | Survey design, sampling, quotas, ethics, analysis and limitations |
+| `surveys/public_survey.md` | Core public questionnaire (7–9 minutes) |
+| `surveys/public_survey_whatsapp.txt` | Short plain-text version for WhatsApp, SMS or paper |
+| `surveys/landowner_survey.md` | Module for people who own or co-own land or homes |
+| `surveys/farmer_survey.md` | Farmer and farm family module |
+| `surveys/farmer_survey_whatsapp.txt` | Short plain-text farmer version |
+| `surveys/resort_worker_survey.md` | Anonymous resort and tourism worker module |
+| `surveys/investor_survey.md` | Confidential investor and developer module |
+| `surveys/council_interview_guide.md` | Semi-structured guide for councils and stakeholders |
+| `surveys/google_form_questions.md` | Settings and structure for the online public survey |
+| `surveys/google_form_builder.gs` | Apps Script that builds the public Google Form |
+| `surveys/build_surveys.py` | Builds PDFs for the survey pack |
 | `LICENSE` | Creative Commons Attribution 4.0 International |
 | `user_comments.md` | Owner's local review comments. **Gitignored; not part of the published brief.** |
 
@@ -78,7 +91,9 @@ Full source list and URLs: Annex D of the brief and `sources/sources.csv`.
 - Read `policy_brief_draft.pdf` for the print version.
 - Read `evidence_ledger.md` for the claim-by-claim sources and verification requests.
 - Read `sources/sources.csv` for the source list in a spreadsheet.
-- Run `python3 build_pdf.py` to rebuild the PDF. The script requires `wkhtmltopdf` and `markdown-it-py`.
+- Run `python3 build_pdf.py` to rebuild the main PDF.
+- Read `surveys/README.md` for the questionnaires and interview guide.
+- Run `python3 surveys/build_surveys.py` to rebuild the survey PDFs. Both scripts require `wkhtmltopdf` and `markdown-it-py`.
 - The owner's review comments are kept in `user_comments.md`, which is gitignored and must not be published.
 
 ## Contributing
