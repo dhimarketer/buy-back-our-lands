@@ -140,7 +140,7 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Buy Back Our Lands — Public Brief v1.1</title>
+<title>Buy Back Our Lands — Public Brief v1.2</title>
 <style>{CSS}</style>
 </head>
 <body>
@@ -157,7 +157,7 @@ def main() -> None:
                 "--quiet",
                 "--enable-local-file-access",
                 "--title",
-                "Buy Back Our Lands — Public Brief v1.1",
+                "Buy Back Our Lands — Public Brief v1.2",
                 "--page-size",
                 "A4",
                 "--margin-top",

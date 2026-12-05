@@ -2,14 +2,14 @@
 
 **A plain-language brief for Maldivian families, farmers, workers, councils, parliamentarians, officials, journalists and investors**
 
-**Public brief — Version 1.1 — 5 December 2026**
+**Public brief — Version 1.2 — 5 December 2026**
 
 **Prepared by:** Maldives Land Protection Project<br>
 **Stable URL:** https://github.com/dhimarketer/buy-back-our-lands<br>
 **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)<br>
-**Cite as:** Maldives Land Protection Project, *Buy Back Our Lands: A 33-Year Lease Limit, an Open Land Register and a Fair Deal for Investors*, public brief v1.1 (5 December 2026), https://github.com/dhimarketer/buy-back-our-lands.
+**Cite as:** Maldives Land Protection Project, *Buy Back Our Lands: A 33-Year Lease Limit, an Open Land Register and a Fair Deal for Investors*, public brief v1.2 (5 December 2026), https://github.com/dhimarketer/buy-back-our-lands.
 
-**A note on this version.** This version is a plain-language rewrite. The facts, proposals and numbers are the same as v1.0, apart from small corrections to the discount table and a few wording points. We have cut the academic tone, shortened the sentences, added a short introduction and a reader's guide, and moved the detailed legal material to the annexes. Nothing here is government policy or legal advice.
+**A note on this version.** This version responds to a detailed peer review. It fixes the renewal doctrine, defines the "original grant", adds a section on the cost of buying back the land, corrects the refund class and the extension-fee schedule, and updates the constitutional drafting for the 2024 Sixth Amendment. The proposals are otherwise unchanged from v1.1. Nothing here is government policy or legal advice.
 
 **Independence and funding.** This is an independent brief. It received no external funding and was not commissioned by any government, political party, developer, investor or employer body.
 
@@ -61,7 +61,7 @@ A 99-year lease is a sale in everything but name. At a 5 per cent discount rate,
 
 We would change the Constitution so that a foreign party cannot lease Maldivian land for more than 33 years. We would ban every device that restarts the clock: a resale reset, an inheritance reset, a surrender-and-regrant, an automatic renewal, a share transfer or a side letter. We would also require a national referendum before any future government raises the cap.
 
-For existing leases, we would cancel only the years beyond 33. The investor keeps 33 years from the original grant. The state refunds the documented extension premium, which is the fee paid to extend the lease. It does not refund the resort, the construction costs or the profit. If a lease is already past 33 years, there is a ten-year transition. No one is evicted without due process and compensation for buildings where the law requires it.
+For existing leases, we would cancel only the years beyond 33. The investor keeps the lease to the 33-year date counted from the original possession date under the continuous chain. The state refunds the documented extension premium, which is the fee paid to extend the lease. It does not refund the resort, the construction costs or the profit. If the 33-year date has already passed, the lease moves to a staggered 10-15 year transition. No one is evicted without due process and compensation for buildings where the law requires it.
 
 **Safeguard:** the cap applies to foreign-held leases, not to a citizen's family home. Existing investors keep 33 years. A court or tribunal can review a disputed valuation or conversion.
 
@@ -81,15 +81,15 @@ A secret deal is not a market. The Ras Malé agreement was not put out to compet
 
 We would require every new foreign lease, extension and transfer to go through a public tender, with an independent valuation, a minimum rent or premium, and a published contract before signature. No free land. No side letters. No deals that bypass the Majlis. No resets, no share-sale tricks and no sublease that outlasts the head lease.
 
-We would also require a 25 per cent cap on land held by nationals of any single country, and at least 30 per cent Maldivian equity or 40 per cent of land for Maldivian citizens in a large zone. Local jobs, training and public access would be written into the contract.
+We would also require a 25 per cent cap on land in any single zone held by nationals of any one country, and at least 30 per cent Maldivian equity or 40 per cent of land for Maldivian citizens in a large zone. Local jobs, training and public access would be written into the contract.
 
-**Safeguard:** the rules are published in advance. Losing bidders can go to court. The evaluation committee is independent and its members are named. There is no nationality ban; the rules are about control and terms.
+**Safeguard:** the rules are published in advance. Losing bidders can go to court. The evaluation committee is independent and its members are named. There is no nationality ban. There are concentration limits and control tests.
 
 ### Action 4. Treat investors fairly
 
 The strongest argument for 99-year leases is that banks will not lend against a short lease. That argument has force, but it is not the whole story. Thailand has a large tourism economy built on 30-year leases. A 33-year lease can be financed if the rent is predictable, the building can be depreciated, the lease can be mortgaged and the tenant has a fair chance to renew.
 
-We would create a Lease Conversion Facility to negotiate the move from 99 to 33 years. It would protect performing mortgages, offer a menu of cash, bonds or rent credits, and pay compensation for buildings where the law requires it. It would publish a standard 33-year lease with a five-year rent review, a mortgage right, and a renewal option that is earned by performance, not granted automatically.
+We would create a Lease Conversion Facility to negotiate the move from 99 to 33 years. It would protect performing mortgages, offer a menu of cash, bonds or rent credits, and pay compensation for buildings where the law requires it. It would publish a standard 33-year lease with a five-year rent review, a mortgage right, and an open re-tender at expiry. The incumbent may bid, with no automatic renewal, option or matching right.
 
 **Safeguard:** the facility is not a bailout. It does not forgive rent, taxes or debts. It does not reward a project that is in breach. The state's guarantee is limited and published.
 
@@ -111,7 +111,7 @@ This is the consistency question. If a resort owner's children can inherit the r
 
 Inheritance would transfer the **remaining term** of a lease, never a new term. The heir must be a Maldivian citizen or a Maldivian-controlled entity. A foreign heir must transfer the lease to a qualified Maldivian person or entity within twelve months. If not, the lease ends and the state pays compensation for the buildings.
 
-A resort heir can inherit the shares and the remaining lease. But the lease still ends at 33 years, and the resort is re-tendered. A farming heir who will actively farm inherits the remaining term and gets a first right to renew at re-tender. If no heir wants to farm, the land goes to an active farmer, with compensation for improvements.
+A resort heir can inherit the shares and the remaining lease. But the lease still ends at 33 years, and the resort is re-tendered. A farming heir who will actively farm inherits the remaining term and gets priority under published active-farmer criteria. This is a priority in the allocation, not a matching right in a foreign tender. If no heir wants to farm, the land goes to an active farmer, with compensation for improvements.
 
 **Safeguard:** a family home is protected from forced sale. Co-owned family land gets five years to settle. Minors are protected by a trust. The rule does not replace the Shariah rules on distribution; it says what happens to the lease after the estate is distributed.
 
@@ -131,7 +131,7 @@ Finally, we would enforce the rules. Unlawful extension, resetting, fronting, fa
 - We do not propose taking a resort without compensation.
 - We do not propose cancelling a citizen's family home, citizen freehold or lawful inheritance.
 - We do not propose banning a second home. The tax makes hoarding expensive; it does not make ownership illegal.
-- We do not propose a rule based on nationality or religion.
+- We do not propose a nationality ban or a religious test. We do propose concentration limits and control tests.
 - We do not propose retroactive criminal punishment.
 - We do not propose closing the Maldives to the world.
 - We do not promise that the constitutional amendment will pass. We set out an ordinary-law fallback and explain its limits.
@@ -171,10 +171,12 @@ The main text names its sources in plain language: "the Constitution says", "the
 - **Sublease:** a lease from the main lessee to someone else. It cannot be longer than the head lease.
 - **Rolling lease:** a lease that starts a new 99-year term on a sale or inheritance. The clock never ends.
 - **Extension premium:** the fee paid to the state to extend a lease, for example from 50 to 99 years.
+- **Original grant:** the date possession was first granted under the current continuous lease chain, including statutory extensions. A fresh lease granted after genuine expiry and reversion starts a new chain.
 - **Beneficial owner:** the real person who controls a company or lease, even if another name is on the paper.
 - **Fronting:** using a Maldivian name to hold land for a foreign owner.
+- **Foreign-controlled:** more than 50 per cent of shares or voting rights held by foreign parties, alone or together. A lower shareholding can also be control if the facts show effective control through board appointment, veto rights, a management agreement or a nominee.
 - **Primary residence:** the one home a household lives in. A flat or apartment counts.
-- **Household:** a spouse and dependent children. Adult children form their own household when they set up a separate home.
+- **Household:** a spouse and dependent children who live in the home for most of the year. Adult children form their own household when they set up a separate home. Nominal or paper households do not qualify.
 - **Land holding tax:** an annual tax on additional residential land or homes above the family's one primary residence.
 - **Build-or-return:** the rule that state-allocated land must be built on within a set time, or it goes back to the state for another family.
 - **Strategic land:** land important for security, food, water, culture, public access or climate adaptation.
@@ -208,7 +210,7 @@ Table 1 shows the share of freehold value captured by a lease at different disco
 
 At a 5 per cent discount rate, a 99-year lease is worth 99.2 per cent of freehold value. At 8 per cent, it is worth virtually 100 per cent. The state keeps a reversion that is worth almost nothing today. That is why a 99-year lease is often described as a sale in everything but name.
 
-A 33-year lease is not a freehold either. At 5 per cent, it captures about 80 per cent of freehold value; at 8 per cent, about 92 per cent. But it leaves a meaningful reversion, and it comes back within one generation. That is the point. The choice is not between "full value" and "no investment". It is between a lease that returns and a lease that does not.
+A 33-year lease is not a freehold either. At 5 per cent, it captures about 80 per cent of freehold value; at 8 per cent, about 92 per cent. At 8 per cent, the reversion is only 8 per cent. The case for 33 years is not that it captures a lot less value today. It is that the land comes back within a generation, while a 99-year lease does not. That is the choice: a lease that returns, or a lease that does not.
 
 The rolling lease makes the comparison starker. If every sale or inheritance starts a new 99-year term, the reversion never arrives. The lease is perpetual. Each individual term is 99 years, so it satisfies the letter of the Constitution. It defeats the purpose.
 
@@ -251,8 +253,10 @@ The Ras Malé project is the immediate case. The reported terms are set out in T
 | Resale and inheritance | Reported new 99-year term on each sale or inheritance; the company later revised the wording |
 | Procurement | No competitive tender reported |
 | Contract | Not published |
-| Investment projection | USD 20 billion by the government; USD 12 billion by the developer, according to reports |
-| Per-country cap | 25% of zone land for nationals of any single country, under the bill |
+| Investment projection | A range of projections: USD 12 billion in developer interviews, USD 20 billion from the government, and USD 30 billion gross / USD 18 billion net in later reporting. These are projections, not commitments. |
+| Per-zone cap | 25% of zone land for nationals of any single country, under the bill |
+
+The bill is in committee, with review due on 7 December and the session extended to 15 December. It has not passed. The government says the reclamation of the 1,009 hectares now costs about USD 330 million, which puts the 500 hectares in the deal at roughly USD 160 million of public reclamation cost. That is the public investment being handed over without an acquisition fee.
 
 There is a case for the project. It could bring foreign currency, jobs, hotels, a marina, schools and clinics. The government says the state takes no loan and gives no sovereign guarantee, and that revenue sharing is worth more than an upfront payment. Those are legitimate arguments. This paper does not reject them.
 
@@ -262,7 +266,7 @@ First, the price is opaque. There was no competitive tender and no published ind
 
 Second, the reset defeats the cap. A 99-year lease with a new 99-year term on each sale is not a 99-year lease in any meaningful sense.
 
-Third, the housing purpose has been diluted. Ras Malé was presented as the answer to the housing crisis. Half of it is now a luxury real-estate project, while more than 22,000 people have applied for 15,000 plots. The 5,000 flats are welcome, but they are in Hulhumalé, not on the leased land, and their cost is deducted from the state's share.
+Third, the housing purpose has been diluted. Ras Malé was presented as the answer to the housing crisis. The President promised 15,000 residential plots. Half of it is now a luxury waterfront. Under the earlier Binveriya scheme, about 19,000 people were found eligible for 9,003 plots. The 5,000 flats are welcome, but they are in Hulhumalé, not on the leased land, and their cost is deducted from the state's share.
 
 Fourth, the public is asked to trust a promise. "Not an inch sold" is a legal formality. The public needs the contract, the term, the reset clause, the valuation, the beneficial owners and the enforcement mechanism.
 
@@ -306,20 +310,23 @@ The current Constitution allows a foreign lease of up to 99 years. It does not r
 
 **What we would do.**
 
-- Change the Constitution so that a foreign party cannot lease Maldivian land for more than 33 years. The 33 years run from the date the land was first leased, not from a later transfer or renewal.
+- Change the Constitution so that a foreign party cannot lease Maldivian land for more than 33 years. The 33 years run from the date possession was first granted under the current continuous lease chain, including statutory extensions. A later transfer or renewal does not restart the clock.
 - Ban every device that restarts the clock: a resale reset, an inheritance reset, a surrender-and-regrant, an automatic renewal, a share transfer, a trust, a nominee arrangement or a side letter.
 - Look through companies. A Maldivian company controlled by a foreign owner is a foreign lease for this purpose.
 - Add a referendum lock. Any future government that wants to raise the cap must win a national referendum, not only a vote in the Majlis.
+- Note the 2024 Sixth Amendment. It changed Article 251(c) on foreign military use and added a referendum requirement for any change to Article 262(b) itself. That means the amendment to install the 33-year lock also requires a referendum. This is a real campaign cost, not a technicality.
 - Pass a Land Tenure and Lease Transparency Act to put the definitions, the anti-avoidance rules, the register, the transition and the offences in one place.
 - Leave citizen family homes and citizen leases alone. The cap applies to foreign-held leases.
 
-For existing leases, we would cancel only the years beyond 33. The investor keeps 33 years from the original grant. The state refunds the documented extension premium, which is the fee paid to extend the lease. It does not refund the resort, the construction costs, the rent already paid or the profit. If a lease is already past 33 years, there is a ten-year transition. If the state needs the land earlier for a genuine public purpose, it must follow the law: a court order, fair compensation and an independent valuation.
+For existing leases, we would cancel only the years beyond 33. The investor keeps the lease to the 33-year date counted from the original possession date. The state refunds the documented extension premium, which is the fee paid to extend the lease. It does not refund the resort, the construction costs, the rent already paid or the profit. If the 33-year date has already passed, the lease moves to a staggered 10-15 year transition. If the state needs the land earlier for a genuine public purpose, it must follow the law: a court order, fair compensation and an independent valuation.
+
+This definition has a consequence that the public and investors should hear plainly. Many resorts were first leased before 1993. They are already past 33 years. They will not get 33 more years. They will move to the transition, and their re-tenders will be staggered by cohort so that the whole resort sector is not put on the market at once. The land audit will establish the exact distribution. Until then, this is a planning assumption, not a forecast.
 
 **What it means for you.** If you are an investor, you keep the 33 years you were originally promised before the extensions, and you get your extension fee back. If you are a resort worker, the resort keeps operating through the transition. If you are a family, the land comes back within one generation. If you are a future government, the cap cannot be quietly raised.
 
 **The safeguard.** No one is evicted without due process. The refund is a statutory entitlement, not a favour. An independent tribunal hears disputes. The transition is published lease by lease. There is no retroactive criminal liability.
 
-**What it costs.** The refund is the largest cost in the package. There are 54 resort leases granted or extended to 99 years since 2016. If every one paid an average extension premium of USD 5 million, the refund is about USD 270 million. If the average is USD 10 million, it is about USD 540 million. Paid over ten years, that is USD 27 to 54 million a year, or roughly 0.3 to 0.7 per cent of a USD 8 billion economy. No interest is added to the premium. The actual figure depends on the audited fees and the payment option. Section 9 explains this in more detail.
+**What it costs.** The refund is the largest cost in the package. There are 54 resort leases granted or extended to 99 years since 2016. If every one paid an average extension premium of USD 5 million, the refund is about USD 270 million. If the average is USD 10 million, it is about USD 540 million. Paid over ten years, that is USD 27 to 54 million a year, or roughly 0.3 to 0.7 per cent of a USD 8 billion economy. No interest is added to the premium. The actual figure depends on the audited fees and the payment option. Section 9A explains this in more detail.
 
 ### Action 2. Open the land register and audit who owns what (M3 and M4)
 
@@ -355,8 +362,9 @@ The audit would cover every 99-year lease granted since 2015, every lease above 
 - Publish the full contract, all annexes and all side letters at least 14 days before signature. If the government cannot publish it, it should not sign it.
 - Require a rent, a premium or a published in-kind contribution. No free land. An in-kind contribution such as housing or infrastructure is independently valued and counted against the price.
 - Ban resets, automatic renewal, surrender-and-regrant, inheritance resets and share-sale tricks. A sublease or strata unit cannot outlast the head lease.
-- Require beneficial-ownership disclosure, a 25 per cent cap on land held by nationals of any single country, and at least 30 per cent Maldivian equity or 40 per cent of land for Maldivian citizens in a large zone.
+- Require beneficial-ownership disclosure, a 25 per cent cap on land in any single zone held by nationals of any one country, and at least 30 per cent Maldivian equity or 40 per cent of land for Maldivian citizens in a large zone.
 - Write local jobs, training, procurement and public access into the contract, with penalties for non-compliance.
+- Close the tender loopholes. The Tourism Act exempts some government-invested and joint-venture islands from public tender, and the 15th Amendment expanded cross-subsidy leasing to "any other important policies". The CMCC land-for-reclamation barter is the documented case. The SEZ "sustainable township" route is another path to the same project. The tender rule must cover both, and any cross-subsidy must be independently valued and approved by the Majlis.
 
 **What it means for you.** If you are a Maldivian company, you can compete for a lease on published terms, not on who knows the minister. If you are a citizen, you can see what was promised and what was paid. If you are a small investor, you are not shut out by a deal that was stitched up before the tender opened.
 
@@ -370,11 +378,13 @@ The audit would cover every 99-year lease granted since 2015, every lease above 
 
 **What we would do.**
 
-- Create a Lease Conversion Facility. It negotiates the move from 99 to 33 years and offers investors a menu: cash over up to ten years, a tradable ten-year bond, a credit against future rent, equity in a re-tendered project, or a priority right to bid.
+- Create a Lease Conversion Facility. It negotiates the move from 99 to 33 years and offers investors a menu: cash over up to ten years, a tradable ten-year bond, a credit against future rent, equity in a re-tendered project, or a fair chance to bid in the re-tender.
 - Protect performing mortgages. A conversion does not accelerate a loan. The state, the lender and the borrower agree a workout. The state may guarantee a leasehold mortgage for a qualified project, but it does not guarantee the developer's profit.
-- Publish a standard 33-year lease with a five-year rent review, a mortgage right, compensation for buildings at expiry, and a renewal option that is earned by performance, not granted automatically.
+- Publish a standard 33-year lease with a five-year rent review, a mortgage right, compensation for buildings at expiry, and an open re-tender at expiry. The incumbent may bid, with no automatic renewal, option or matching right.
+- Make the re-tender real. At the 33-year date, the land returns to the state and is re-tendered. The incumbent may bid. There is no automatic renewal, option or matching right.
+- Protect unit owners. The committee should amend the bill so every unit lease ends with the head lease, the end date is disclosed at purchase, and no unit already sold is truncated retroactively. If a unit is ever truncated, compensation goes to the unit owner, not the developer.
 - Handle refusal fairly. If an investor refuses the conversion, the lease remains valid until the 33-year date. The state does not expropriate the resort. At the end of the term, the normal expiry and compensation rules apply. The investor can bid in the re-tender.
-- Publish the transition schedule. Every affected lease is listed with its original grant date, its 33-year date, the extension premium paid, the refund option chosen and the re-tender date.
+- Publish the transition schedule. Every affected lease is listed with its original possession date under the continuous chain, its 33-year date, the extension premium paid, the refund option chosen and the re-tender date.
 
 **What it means for you.** If you are an investor, you get a published rulebook, a fair transition and a real chance to keep operating. If you are a resort worker, the resort keeps operating through the transition. If you are a citizen, you can see the refund and the re-tender, not a secret settlement.
 
@@ -393,9 +403,9 @@ At the same time, land hoarding is creating a landowner class. A small number of
 - Replace the upfront land sale with a recurring revenue model: competitive land rent reviewed every five years, a revenue share, a resale levy, a share of land-value gains from public infrastructure and zoning, and a tender premium.
 - Compare offers on net present value, not on the headline number. Publish the model before the tender.
 - Abolish tax exemptions for special zones, townships and resorts unless the Majlis approves them in public with a cost-benefit analysis.
-- Keep sale proceeds and rent in Maldivian banks, not in an offshore escrow.
+- Publish the escrow agreement and its signatories. Keep sale proceeds and rent in a named Maldivian escrow account, not an offshore account.
 - Give every household one tax-free primary residence, including the land under it. A flat or apartment counts as a home. A married couple cannot claim two exemptions. Adult children get their own exemption when they form a separate household.
-- Charge an annual holding tax on additional residential land or dwellings: 1 per cent of value for a second home, 2 per cent for a third, and 3 per cent for a fourth and above. The first MVR 3 million of a household's aggregate taxable value is exempt.
+- Charge an annual holding tax on additional residential land or dwellings: 1 per cent of value for a second home, 2 per cent for a third, and 3 per cent for a fourth and above. The first MVR 3 million of a household's aggregate taxable value is exempt. The exemption requires occupancy. Artificial splitting into nominal households is not allowed; the registrar and the valuation office can look at the facts.
 - Charge a higher rate for vacant land. For state-allocated land, apply a build-or-return rule: a housing plot must be built on and settled within five years; a commercial or resort lease must be built within its construction period. If not, the land returns to the state and is reallocated to an eligible family or re-tendered. For private freehold land, the state cannot simply take it because it is empty; a higher vacant-land tax applies, and compulsory acquisition is only for a genuine public purpose with fair compensation.
 - Create an independent Land Valuation Office. It assesses and values land, may revise a valuation no more than once a year unless there is a material change, and may set different values for specific sections of an island. It publishes its method, and owners can appeal to a Land Valuation Tribunal.
 - Give relief to active farmland up to a published viable-farm area, inherited co-owned family land for five years, and pensioners, disabled people and low-income households. The family home is never taxed out of the family's hands.
@@ -420,7 +430,7 @@ The public question is fair: if resort owners' children can inherit the resort, 
 - Make inheritance transfer the remaining term of a lease, never a new term. This applies to resorts, farms, homes, shops and strata units. No inheritance, will, gift, court order or family settlement can restart the 33-year clock.
 - Require the heir to be a Maldivian citizen or a Maldivian-controlled entity. A foreign heir cannot hold land or a lease directly. The estate must transfer the lease to a qualified Maldivian person or entity within twelve months. If it does not, the lease ends and the state pays compensation for the depreciated value of buildings.
 - Let a resort heir inherit the shares and the remaining lease. But the lease still ends at 33 years. At that point the resort is re-tendered, with compensation for the buildings and a fair chance for the incumbent to bid. The heir does not get a new 99-year term.
-- Let an active farming heir inherit the remaining term and get a first right to renew at re-tender. If no heir wants to farm, the land goes to an active farmer, with compensation for improvements. The state may not divide a farm into plots too small to farm.
+- Let an active farming heir inherit the remaining term and get priority under published active-farmer criteria. This is a priority in the allocation, not a matching right in a foreign tender. If no heir wants to farm, the land goes to an active farmer, with compensation for improvements. The state may not divide a farm into plots too small to farm.
 - Protect a family home. A citizen heir inherits the family home and the remaining lease or freehold. The existing Land Act rules on minimum plot size and one dwelling per island continue to apply. There is no reset, but there is also no forced sale.
 - Give co-owned family land five years to agree a partition, a sale or a family trust. The holding tax is reduced during the grace period. The state provides free mediation.
 - Protect minors. A minor's inheritance is held in trust until majority. The trustee is registered, the land cannot be sold without court approval, and the child's interest is published with personal details redacted.
@@ -484,11 +494,15 @@ The public question is fair: if resort owners' children can inherit the resort, 
 
 **If you own a second home or a small plot.** You pay 1 per cent of the value above the MVR 3 million threshold. If the plot is inherited family land, you get five years to settle it with your siblings, at a reduced rate. If you sell, the resale levy applies. You do not have to sell your family land, but you cannot hold a large portfolio idle without paying.
 
-**If you are a farmer.** Active farmland is protected, up to a published viable-farm area. An active farming heir inherits the remaining term and gets a first right to renew at re-tender. If no heir wants to farm, the land goes to an active farmer, and the family is paid for improvements. The state cannot divide the farm into plots too small to farm.
+**If you are a farmer.** Active farmland is protected, up to a published viable-farm area. An active farming heir inherits the remaining term and gets priority under published active-farmer criteria. This is a priority in the allocation, not a matching right in a foreign tender. If no heir wants to farm, the land goes to an active farmer, and the family is paid for improvements. The state cannot divide the farm into plots too small to farm.
 
 **If you work in a resort.** The resort keeps operating through the transition. The lease is not cancelled overnight. At 33 years, the resort is re-tendered, and the sitting operator can bid. The state pays compensation for the buildings where the law requires it. The goal is to keep the jobs and the investment while changing the term.
 
 **If you are an investor.** You get a published rulebook, a fair transition, a refund of the extension premium, protection for performing mortgages, and a 33-year lease that can be financed. You do not get a perpetual claim on the land. If you want a project that lasts for generations, build a good one and compete for the next term.
+
+**If you have already bought a unit in a zone.** The bill has not passed and no units have been sold, so this problem is avoidable. The committee should require every unit lease to end with the head lease and disclose the end date at purchase. No unit already sold should be truncated retroactively. If a unit is ever truncated by law, the compensation should go to the unit owner, not the developer.
+
+**If you are an incumbent resort operator.** You may bid in the open re-tender when the lease ends. You do not get an automatic renewal, an option or a matching right. Your knowledge of the asset is an advantage, but it is not a legal entitlement. That is the price of a rule that binds everyone.
 
 **If you are a young family looking for land.** The reform does not build a house for you. It does three things that help. It keeps the best land from being locked away for 99 years. It makes vacant state land return to the pool if it is not built on. It taxes large holders so that hoarding is costly. Those are not a housing policy on their own, but they are the foundation for one.
 
@@ -504,7 +518,7 @@ The public question is fair: if resort owners' children can inherit the resort, 
 
 **Is this anti-foreign?** No. The Maldives needs foreign investment, and this paper says so. The rule is about the terms on which land is held, not about the nationality of the investor. A foreign investor can still build, operate, borrow and earn a fair return for 33 years. What we are ending is a perpetual claim on Maldivian land.
 
-**Will it scare investors away?** Some investors will not like it. The ones who wanted a 99-year reset will look elsewhere. But serious investors care about predictable rules, enforceable contracts, mortgageability and a fair return. A published 33-year lease with a real transition is more predictable than a 99-year deal that can be reversed by the next government. The 2012 GMR cancellation is a warning about what happens when a contract is torn up without a clear rule. This paper is designed to avoid that: honour 33 years, refund the premium, protect mortgages and pay for buildings.
+**Will it scare investors away?** Some investors will not like it. The ones who wanted a 99-year reset will look elsewhere. But serious investors care about predictable rules, enforceable contracts, mortgageability and a fair return. A published 33-year lease with a real transition is more predictable than a 99-year deal that can be reversed by the next government. The 2012 GMR cancellation is a warning about what happens when a contract is torn up without a clear rule. This paper is designed to avoid that: honour the 33-year cap from the original possession date, refund the premium, protect mortgages and pay for buildings.
 
 **What happens to the Ras Malé deal?** It should be renegotiated to 33 years, with no reset. The government should publish the contract, the valuation and the beneficial owners. If the project is good, it can still proceed. If it only works with a perpetual lease, the public should know that before the land is handed over.
 
@@ -512,9 +526,19 @@ The public question is fair: if resort owners' children can inherit the resort, 
 
 **What if I own two homes?** You keep both. You pay the holding tax on the second home. If it is a small flat below the threshold, you may pay nothing. If it is a large villa, you pay 1 per cent of the value above the threshold.
 
+**What if I already bought a unit in a zone?** The bill has not passed and no units have been sold. If any unit is later affected by a change in the law, the compensation should go to the unit owner, not the developer. The committee should amend the bill now so that every unit lease ends with the head lease and the end date is disclosed at purchase.
+
+**Does the sitting resort get a new lease?** No automatically. When the 33 years end, the land returns to the state and is re-tendered. The sitting operator may bid. There is no automatic renewal, option or matching right.
+
+**What does "original grant" mean?** It means the date possession was first granted under the current continuous lease chain, including statutory extensions. A transfer or renewal does not restart the clock. A fresh lease after genuine expiry starts a new chain. This is why many older resorts will move to the 10-15 year transition, not get 33 more years.
+
+**Why does the referendum matter?** The 2024 Sixth Amendment added a rule that any change to Article 262(b), the referendum clause, itself needs a referendum. So the amendment that installs the 33-year lock also needs a public vote. That is a real campaign cost, not a technicality.
+
+**Who pays for the buildings?** The Tourism Act already provides a clearing house. At re-tender, the incoming lessee pays the state the depreciated value of the buildings; the state pays the outgoing lessee. If the sitting operator wins the re-tender, compensation is waived. The state should cap and publish the risk for failed tenders.
+
 **What if I inherited land with my siblings?** You get five years to agree a partition, a sale or a family trust. The tax is reduced during that period. The state provides free mediation. No heir can be forced out without a court order or a fair agreement.
 
-**What if I am a farmer?** Active farmland is protected. An active farming heir has a first right to renew. If the family does not want to farm, it is paid for the improvements and the land goes to an active farmer. The state cannot split the farm into plots too small to farm.
+**What if I am a farmer?** Active farmland is protected. An active farming heir gets priority under published active-farmer criteria. This is a priority in the allocation, not a matching right in a foreign tender. If the family does not want to farm, it is paid for the improvements and the land goes to an active farmer. The state cannot split the farm into plots too small to farm.
 
 **What if my child is a foreign citizen?** Your child can inherit the money and the shares, but not the land directly. The estate must transfer the lease to a Maldivian citizen or a Maldivian-controlled entity within twelve months. This is the same rule for everyone, and it follows the Constitution's ban on foreign ownership.
 
@@ -526,7 +550,7 @@ The public question is fair: if resort owners' children can inherit the resort, 
 
 **What if the Constitution cannot be changed?** Then pass the strongest ordinary law possible: a 33-year cap, a public register, a fair transition and a ban on resets. It can be repealed by a future government, so be honest about that. Keep campaigning to entrench it. An ordinary law is better than nothing, but it is not a permanent fix.
 
-**How will you pay for the refunds?** The refund is the extension premium only, with no interest. It is paid over up to ten years, in cash, bonds or rent credits. The cost is about USD 270 to 540 million over ten years, or roughly 0.3 to 0.7 per cent of GDP a year. It can be financed from the general budget, asset recoveries and a windfall levy. It should not be financed by signing more 99-year leases.
+**How will you pay for the refunds?** The refund is the extension premium only, with no interest. It is paid over up to ten years, in cash, bonds or rent credits. The central estimate is about USD 350 to 400 million over ten years, or roughly 0.45 to 0.5 per cent of GDP a year. The full range is USD 270 to 540 million. It can be financed from the general budget, asset recoveries and a windfall levy. It should not be financed by signing more 99-year leases.
 
 **Is this just politics?** It becomes politics if the public cannot see the deals. That is why the register, the audit and the lease-expiry calendar matter. The rule should bind every party. A reform that only one party supports will not last.
 
@@ -569,16 +593,20 @@ A reform that changes the rules for existing leases must answer four questions. 
 |---|---|
 | A new foreign investor after the law passes | Maximum 33 years; public tender; no reset |
 | An existing foreign lease of 33 years or less | Unchanged |
-| An existing foreign lease over 33 years, not yet past 33 | Reduced to 33 years from the original grant; you stay to the 33-year date; extension premium refunded |
-| An existing foreign lease already past 33 years | Ten-year transition; then re-tender; compensation for buildings where the law requires it |
+| An existing foreign lease over 33 years, not yet past 33 | Reduced to 33 years from the original possession date under the continuous chain; you stay to the 33-year date; extension premium refunded |
+| An existing foreign lease already past 33 years | Staggered 10-15 year transition; then re-tender; compensation for buildings where the law requires it |
 | A project under negotiation, including Ras Malé | No ratification until the new law passes; renegotiate to 33 years; no reset |
 | A citizen with a home or freehold | Unchanged in term; inheritance under the new rule; holding tax under the new tax |
 | A sublease or strata unit | Cannot outlast the head lease; no reset |
 | A lender with a performing mortgage | Protected during the transition; workout with the borrower |
 
+**The 33-year date is counted from the original possession date, not from the date of this law.** Many resorts were first leased before 1993. They are already past 33 years. They will not get 33 more years; they will move to the staggered 10-15 year transition. The audit will establish the exact distribution. This is the honest answer, even though it is less generous than "33 more years".
+
 ### The refund, in plain language
 
-The refund is the **extension premium**, not the resort. It is the fee the investor paid to extend the lease, for example from 50 to 99 years. The published fee is USD 5 million inside a reduced-fee window and USD 10 million outside it. The state audits every payment and publishes the amount, the date and the bank record.
+The refund is the **extension premium**, not the resort. It is the fee the investor paid to extend the lease, for example from 50 to 99 years. The published fee depends on the extension: USD 5 million for 50 to 99 years inside a reduced-fee window, USD 5.5 million over 12 months, USD 6 million over 24 months, and USD 10 million outside a window. Shorter extensions have lower fees. The state audits every payment and publishes the amount, the date and the bank record.
+
+The 99-year premium is refunded in full. Earlier extension fees, such as the 25-to-50-year fees, are refunded for the cancelled years only. All 54 leases are treated the same, whether they were granted under one party or another. An instalment plan that defaulted never completed the extension, so there is no 99-year premium to refund; the amount already paid is offset against future rent under the Tourism Act.
 
 The refund is paid in one of three ways: cash over up to ten years, a tradable ten-year government bond, or a credit against future land rent. There is no interest added to the premium. The bond option may carry a market coupon; that is a financing cost, not an interest add-on, and it is published.
 
@@ -586,7 +614,9 @@ The refund does **not** cover construction costs, rent already paid for the use 
 
 ### The buildings
 
-If the lease runs to its 33-year date, the investor has had 33 years to recover the investment. At expiry, the Tourism Act requires the state to pay the depreciated value of the resort's buildings within two years. That rule continues to apply. If the state needs the land before the 33-year date for a genuine public purpose, the property clause in the Constitution applies: a law, a court order, fair compensation and an independent valuation. The state cannot use the cap as a way to take a profitable resort without compensation.
+If the lease runs to its 33-year date, the investor has had 33 years to recover the investment. At expiry, the Tourism Act requires the state to pay the depreciated value of the resort's buildings within two years. That rule continues to apply. The Act also provides the funding mechanism. At re-tender, the incoming lessee pays the state the depreciated value of the buildings under section 11(b); the state pays the outgoing lessee under section 7(b). If the former lessee wins the re-lease, compensation is waived under section 7(c). The state should publish a capped contingent liability for failed tenders and hold the proceeds in the Land Restoration Account. If the state needs the land before the 33-year date for a genuine public purpose, the property clause in the Constitution applies: a law, a court order, fair compensation and an independent valuation. The state cannot use the cap as a way to take a profitable resort without compensation.
+
+**Unit owners.** The bill has not passed and no units have been sold. The committee should amend it now so that every unit lease ends with the head lease, there is no reset, the end date is disclosed at purchase, and no unit already sold is truncated retroactively. If a unit is ever truncated by law, compensation must flow to the unit owner, not the developer. The person who paid for the home should not bear a loss that the developer is refunded for.
 
 ### Inheritance, in plain language
 
@@ -595,7 +625,7 @@ If the lease runs to its 33-year date, the investor has had 33 years to recover 
 | Asset | Who can inherit | What they get | What happens at the end |
 |---|---|---|---|
 | Resort lease held by a company | Citizen or Maldivian-controlled entity; foreign heirs must divest within 12 months | Shares and the remaining lease term; no reset | Lease ends at 33 years; re-tender; compensation for buildings |
-| Farm lease | Active farming heir first; otherwise a qualified farmer | Remaining term; no reset; no fragmentation below a viable size | Re-tender with compensation for improvements |
+| Farm lease | Active farming heir has priority under published criteria; otherwise a qualified farmer | Remaining term; no reset; no fragmentation below a viable size | Re-tender with compensation for improvements |
 | Family home | Citizen heir | Remaining term or freehold; no reset | Existing Land Act rules; no forced sale |
 | Shop or commercial unit | Citizen or Maldivian-controlled entity | Remaining term; no reset | Head lease end date applies |
 | Strata unit | Citizen or Maldivian-controlled entity | Remaining unit lease; no reset | Head lease end date applies |
@@ -603,37 +633,29 @@ If the lease runs to its 33-year date, the investor has had 33 years to recover 
 | Minor heir | Trust until majority | Beneficial interest; no sale without court approval | On majority, the remaining term |
 | Co-owned family land | All heirs under the applicable law | Shares; five-year grace to settle | Partition, sale or family trust by agreement |
 
-**Resort owners' children.** They can inherit the shares and the remaining lease. They can run the resort, sell the shares or appoint a manager. They cannot inherit a new 99-year term. At 33 years, the resort is re-tendered. They can bid, and their knowledge of the asset is an advantage. That is fair. It is the same rule as a farmer's child who inherits the remaining farm lease and can bid to renew.
+**Resort owners' children.** They can inherit the shares and the remaining lease. They can run the resort, sell the shares or appoint a manager. They cannot inherit a new 99-year term. At 33 years, the resort is re-tendered. They can bid, and their knowledge of the asset is an advantage. That is fair. It is the same rule as a farmer's child who inherits the remaining farm lease and can bid in the re-tender.
 
-**Farmers' children.** An active farming heir inherits the remaining term and gets a first right to renew at re-tender. If no heir wants to farm, the land goes to an active farmer, with compensation for the improvements made by the family. The state does not divide the farm into plots too small to farm. This protects food security and gives the family a fair exit.
+**Farmers' children.** An active farming heir inherits the remaining term and gets priority under published active-farmer criteria. This is a priority in the allocation, not a matching right in a foreign tender. If no heir wants to farm, the land goes to an active farmer, with compensation for the improvements made by the family. The state does not divide the farm into plots too small to farm. This protects food security and gives the family a fair exit.
 
 **Foreign spouses and foreign heirs.** A foreign spouse or foreign child cannot hold land directly. If the citizen spouse dies and the foreign spouse is the only heir, the estate must transfer the land to a qualified Maldivian person or entity within twelve months, or the state buys out the lease with compensation for the buildings. The foreign heir keeps the monetary value; the land stays under citizen control. This rule must be drafted carefully with counsel to ensure it is consistent with the Constitution, the Land Act, the inheritance law and human-rights obligations.
 
 **Family homes.** A family home is not a speculative asset. The heir can keep it. The holding tax does not apply to the household's primary residence. If the heir already has a primary residence, the inherited home becomes an additional property and the tax applies after the grace period. The state provides mediation before any forced sale.
 
+**The compensation base.** Where a lease ends, compensation covers the depreciated buildings and fixed assets, not the land value; the land remains with the state. A citizen heir keeps a freehold home. A farming family is paid for improvements. Counsel must confirm that the compensation base is consistent with Article 40 and with the Shariah shares of the heirs.
+
 ### What the state should say to investors
 
-> The Maldives welcomes foreign investment. It will honour 33 years of every existing lease, refund the premium paid for the years beyond 33, protect performing mortgages, and pay fair compensation for buildings where the law requires it. It will publish the rules and the contracts. It will not grant a new 99-year term, and it will not allow a reset. Investors who want a predictable, bankable, publicly defensible project will find a fair process. Investors who want a perpetual claim on Maldivian land will not.
+> The Maldives welcomes foreign investment. It will honour the 33-year cap counted from the original possession date. Older leases will move to a staggered 10-15 year transition. It will refund the premium paid for the years beyond 33, protect performing mortgages, and pay fair compensation for buildings where the law requires it. It will publish the rules and the contracts. It will not grant a new 99-year term, and it will not allow a reset. Investors who want a predictable, bankable, publicly defensible project will find a fair process. Investors who want a perpetual claim on Maldivian land will not.
 
 That is a credible investment message. It is also a credible sovereignty message. The two are not opposites.
 
 ---
 
-## 9. What it costs
+## 9. What it costs: the short version
 
 The package costs money. The refund is the largest item. The register, the valuation office, the commission, the audit and the tax administration are smaller but real. The brief does not pretend that the reform is free. It does argue that the cost of doing nothing is larger.
 
-**Table 8. The refund, in round numbers**
-
-| Scenario | Leases | Average premium | Total refund | Annual over 10 years | Share of an USD 8bn economy |
-|---|---:|---:|---:|---:|---:|
-| Low | 54 | USD 5m | USD 270m | USD 27m | 3.4% total; 0.34% a year |
-| High | 54 | USD 10m | USD 540m | USD 54m | 6.8% total; 0.68% a year |
-| Mid | 54 | USD 7.5m | USD 405m | USD 40.5m | 5.1% total; 0.51% a year |
-
-The table excludes interest, because the policy is premium only. It also excludes recoveries from unlawful payments, which reduce the net cost. The GDP figure is the Economic Minister's USD 8 billion estimate. The actual cost depends on the audited fees and the payment option chosen.
-
-The refund is affordable if it is phased and financed honestly. It is not affordable if it is paid in one year from a budget that is already in deficit. The options are cash over ten years, tradable bonds, rent credits, asset recovery and a windfall levy. The government should publish a Land Restoration Account within the general budget, showing the refunds paid, the recoveries, the bonds issued and the outstanding balance. It should be audited every year.
+The central refund estimate is **USD 350–400 million**, paid over ten years. That is roughly USD 35–40 million a year, or about 0.45–0.5 per cent of an USD 8 billion economy. Section 9A sets out the full buyback account: the fee schedule, the 54-lease cohort, the 70- and 75-year cohorts, the financing options and the honest haircut.
 
 The other costs are smaller.
 
@@ -664,6 +686,105 @@ The reform also creates recurring revenue: competitive land rent, a revenue shar
 
 ---
 
+## 9A. The cost of buying back the land
+
+The buyback is not free. It is a purchase: the state pays back the extension fees and gets the end date back. This section sets out what is refunded, how many leases are affected, what it costs, why it is doable, and what the public gets in return.
+
+### What is refunded
+
+Every documented fee paid to extend a lease beyond 33 years is refunded. The 99-year extension premium is refunded in full. A 70-year or 75-year extension premium is also refunded in full, because the whole extension is cancelled. Earlier extension fees, such as the 25-to-50-year fees, are refunded for the cancelled years only. There is no interest added to the premium. There is no refund of construction costs, rent, profit or financing costs. Unlawful payments are recovered, not refunded.
+
+The fee schedule matters because the public debate often uses a single number. The published schedule is more varied.
+
+**Table 9A. Extension fees under the Tourism Act**
+
+| Extension | Fee inside a reduced-fee window | Fee outside a window |
+|---|---:|---:|
+| Up to 50 years (shorter leases) | USD 100,000 per year of extension, lump sum | USD 200,000 per year |
+| 50 to 70 years | USD 2,500,000, lump sum only | Not offered at the reduced rate |
+| 50 to 75 years | USD 3,000,000, lump sum only | Not offered at the reduced rate |
+| 50 to 99 years, lump sum | USD 5,000,000 | USD 10,000,000 |
+| 50 to 99 years, 12-month instalments | USD 5,500,000 | Not available outside a window |
+| 50 to 99 years, 24-month instalments | USD 6,000,000 | Not available outside a window |
+
+The 10th, 13th, 15th and 16th Amendments each reopened a reduced-fee window. The 16th Amendment window ran from 6 December 2025 to 5 June 2026 and has closed. An extension takes effect only when the fee is paid in full. If an instalment plan defaults, the application is terminated and the amount already paid is offset against future rent, not refunded. That is why the audit must distinguish completed 99-year extensions from applications that never completed.
+
+### How many leases are affected
+
+The Economic Minister says 54 resorts were granted or extended to 99 years since 2016. 39 were under President Solih. All 54 are treated the same. That is the non-partisan rule: the reform does not refund one party's leases and cancel another's.
+
+The 54 are not the whole universe. The 15th Amendment also allowed 70-year and 75-year extensions, and earlier 50-year and 35-year leases also exceed 33 years. The audit will enumerate the cohorts: 99-year, 75-year, 70-year, 50-year, and any shorter lease whose remaining term is cut. The refund table below uses the 99-year cohort because it is the best documented. It is a floor, not a final bill.
+
+### What it costs
+
+**Table 9B. Refund scenarios for the 99-year cohort**
+
+| Scenario | Leases | Average premium | Total refund | Per year over 10 years | MVR per year | Share of an USD 8bn economy per year |
+|---|---:|---:|---:|---:|---:|---:|
+| Low | 54 | USD 5m | USD 270m | USD 27m | MVR 416m | 0.34% |
+| Central | 54 | USD 7.5m | USD 405m | USD 40.5m | MVR 624m | 0.51% |
+| High | 54 | USD 10m | USD 540m | USD 54m | MVR 833m | 0.68% |
+
+The central planning band is **USD 350–400 million**, after partial extensions, instalment defaults and recoveries. The high case is the ceiling, not the expected case.
+
+The campaign arithmetic often uses 39 leases at USD 10 million, which gives USD 390 million. That number is in the right range, but the basis is wrong. The legal class is all 54, not only the 39, and most completed extensions paid USD 5–6 million, not USD 10 million. The honest central estimate is USD 350–400 million. The campaign can use the round number, but it should not use a partisan count to get there.
+
+### Why this is doable
+
+In 2026 the government repaid more than USD 1 billion in foreign debt. The buyback asks for USD 27–54 million a year for ten years. That is about 3–5 per cent of what the state already found in one year for creditors.
+
+The comparison is not exact. Debt repayment and land compensation are different budget lines, and reserves are tight. But the order of magnitude matters. The state has recently committed far more money to other large commitments:
+
+- The GMR airport cancellation ended in a USD 271 million arbitration award, paid in 2016.
+- The Ras Malé reclamation is now estimated at about USD 330 million for 1,009 hectares, with earlier estimates of USD 500–700 million. The 500 hectares in the Eagle Hills deal represent roughly USD 160 million of public reclamation cost at the current estimate.
+- The 5,000 Hulhumalé flats are reported to cost USD 400–500 million, deducted from the state's revenue share.
+
+The buyback is a similar order of magnitude to these commitments, and it buys back an asset the public already owns. The alternative is to leave the land under a perpetual lease and lose the reversion.
+
+### How it is financed
+
+- **Cash over ten years.** The simplest option, but a budget pressure. It should be a published line in the Land Restoration Account.
+- **Rent credits.** The cheapest option in foreign-currency terms. The credit offsets future rent, so no dollars leave the country.
+- **Tradable bonds.** These are sovereign borrowing. They should require Majlis approval and a published cap. They are not free money.
+- **Asset recovery.** Unlawful or corrupt extension fees are recovered and offset against the refund.
+- **A windfall levy.** A share of the gain on resale or land-value uplift can fund part of the buyback.
+- **Rent review on the converted islands.** The current average resort rent is about MVR 12 million per island per year (our calculation from MVR 2.07 billion across about 170 resorts). Raising rent on the 54 converted islands by about MVR 11.5 million each per year, roughly doubling today's below-market rent, would generate about MVR 620 million a year, or roughly USD 40 million. That is close to the central refund. This is a planning assumption, not a valuation, but it shows that the buyback can be self-financing if the rent is set correctly.
+
+### The honest caveats
+
+The refund is a haircut. "No interest" is doing quiet work. A premium paid in 2016 and refunded nominally over 2027–2036 recovers only about 47 per cent of its time-adjusted value at 5 per cent, and about 31 per cent at 8 per cent. That is a deliberate policy choice, not an accident. It should be stated openly, not hidden.
+
+The premium refund also does not equal the value of the cancelled years. At a 5 per cent discount rate, a 99-year lease holds 99.2 per cent of freehold value and a 33-year lease holds 80 per cent. About 19 per cent of land value is transferred back to the public without direct compensation. That is the point of the reform, but it is a cost to the investor and should be disclosed.
+
+At 8 per cent, the 33-year lease still captures 92 per cent of value. The case for 33 years is not a large financial discount. It is that the land comes back within one generation, while a 99-year lease does not. The public should not overclaim the financial gain.
+
+Bonds are debt. The state's reserves are tight and the budget is in deficit. The refund competes with housing, health and education. It is affordable only if it is phased, financed openly and paired with a rent review. It is not affordable in one year.
+
+### What the public gets back
+
+At a 5 per cent discount rate, cutting 99 years to 33 years recovers about 19 per cent of each island's land value for the public. Across 54 islands, that is roughly USD 300–600 million of reversion value (our calculation), comparable to the refund. Add the 500 hectares of Ras Malé, whose reclamation cost alone is about USD 160 million at the current estimate, and the public asset is larger.
+
+The buyback is not only a cost. It is a purchase of an asset the public already owns, at a price set by the state's own fee schedule.
+
+### Unit owners and buildings
+
+The bill has not passed and no units have been sold. That makes the unit-owner problem avoidable. The committee should amend the bill now so that:
+
+- every zone head lease is capped at 33 years;
+- every unit lease ends with the head lease;
+- there is no reset on resale or inheritance;
+- the end date is disclosed to the buyer at purchase;
+- no unit already sold is truncated retroactively;
+- if a unit is ever truncated by law, compensation flows to the unit owner, not the developer.
+
+The buildings are a separate cost. The Tourism Act already has a clearing-house mechanism. At re-tender, the incoming lessee pays the state the depreciated value of the buildings under section 11(b); the state pays the outgoing lessee under section 7(b). If the former lessee wins the re-lease, compensation is waived under section 7(c). The state should publish a capped contingent liability for failed tenders and hold the proceeds in the Land Restoration Account. That turns the biggest fiscal hole into a self-funding design, with a small published risk for failed tenders.
+
+### No double taxation
+
+The Land Act already imposes a 15 per cent tax on the sale of a dwelling or land. The zone bill proposes a 4 per cent lease registration fee. The resale levy in this paper should be credited against those charges, so that a seller does not pay 15 per cent, 4 per cent and a new levy on the same transaction. The total should be published and capped.
+
+---
+
 ## 10. What could go wrong, and how we protect against it
 
 A serious reform must state the strongest arguments against itself.
@@ -672,11 +793,15 @@ A serious reform must state the strongest arguments against itself.
 
 | What could go wrong | Why it matters | How we protect against it |
 |---|---|---|
-| Capital flight and lost investment | Investors may cancel projects or leave | Phased transition; 33 years honoured; refunds; published rules; consultation; no retroactive criminal liability |
+| Capital flight and lost investment | Investors may cancel projects or leave | Phased transition; 33-year cap from original possession honoured; staggered transition; refunds; published rules; consultation; no retroactive criminal liability |
 | Arbitration and treaty claims | Existing leases may be protected by contracts or investment treaties | Counsel's opinion before drafting; negotiated conversion; fair compensation; no expropriation without due process |
-| The refund is too expensive | USD 270–540m is a real burden | Ten-year phase; bonds; rent credits; asset recovery; windfall levy; no new sovereign borrowing without Majlis approval |
-| The constitutional amendment fails | A 33-year cap may not get three quarters of the Majlis | Ordinary law first; public campaign; cross-party pact; implementation and evidence; entrench later; be honest about the interim risk |
+| The refund is too expensive | The central estimate is USD 350–400m, with a USD 270–540m range | Ten-year phase; bonds; rent credits; asset recovery; windfall levy; no new sovereign borrowing without Majlis approval |
+| The constitutional amendment fails | A 33-year cap may not get three quarters of the Majlis, and the 2024 Sixth Amendment means installing the lock itself needs a referendum | Ordinary law first; public campaign; cross-party pact; implementation and evidence; budget for the referendum; entrench later; be honest about the interim risk |
 | Corruption and regulatory capture | A register and a tax create new rents and new opportunities | Open data; independent commission; Auditor General; Anti-Corruption Commission; whistleblower protection; published valuations; rotation of valuers |
+| Court capture | The enforcement architecture routes through courts and tribunals | Published judgments; independent appointments; judicial training; appeal routes; international arbitration for foreign investors; public reporting on delays |
+| Unit owners bear the loss | A buyer who paid for a long lease gets a shorter one while the developer gets the premium refund | No retroactive truncation of units already sold; committee amendment so unit leases end with the head lease; if any unit is truncated, compensation flows to the unit owner |
+| The transition is too fast or too slow | A simultaneous re-tender of a large part of the resort sector could shock the industry; delay lets grandfathering entrench | Stagger the transition by cohort; publish the 30-year expiry calendar; audit the chain-start dates; start with the bill-stage amendments before units are sold |
+| Buildings compensation becomes a hidden liability | The Tourism Act requires the state to pay for buildings at expiry | Use the section 11(b) clearing house; incoming lessee pays the state, state pays the outgoing lessee; waiver if the incumbent wins; cap and publish the contingency for failed tenders |
 | Harm to the resort industry | Tourism is the main industry; a sudden change could cost jobs | 33 years is long enough to recover; compensation at expiry; re-tender with incumbent bid; mortgage protection; no immediate cancellation |
 | Harm to ordinary families | A holding tax could hit modest family plots | One primary residence exempt; MVR 3m threshold; five-year grace for inherited land; pensioner, disability and low-income relief; free mediation |
 | Tax evasion and hidden owners | Land can be hidden in companies, trusts or nominees | Look through to beneficial owners; public register; declaration; penalties; asset recovery |
@@ -688,9 +813,9 @@ A serious reform must state the strongest arguments against itself.
 
 ### The strongest argument against this paper
 
-The strongest argument is not that the current government is right. It is that a small, import-dependent economy cannot afford to scare capital away. The Maldives needs foreign currency, hotels, construction, technology and jobs. A sudden change to lease terms could cancel projects, raise borrowing costs and cost workers their livelihoods. The 2012 cancellation of the GMR airport contract is a warning: it ended in a reported USD 271 million cost and damaged investor confidence.
+The strongest argument is not that the current government is right. It is that a small, import-dependent economy cannot afford to scare capital away. The Maldives needs foreign currency, hotels, construction, technology and jobs. A sudden change to lease terms could cancel projects, raise borrowing costs and cost workers their livelihoods. The 2012 cancellation of the GMR airport contract is a warning: it ended in a USD 271 million arbitration award, paid in 2016, and damaged investor confidence.
 
-This paper takes that argument seriously. That is why it proposes a phased transition, not a sudden cancellation. It honours 33 years for every existing lease. It refunds the extension premium. It pays for buildings where the law requires it. It protects performing mortgages. It publishes the rules and gives the sitting operator a fair chance to bid. It does not impose retroactive criminal liability. It requires counsel's review before implementation.
+This paper takes that argument seriously. That is why it proposes a phased transition, not a sudden cancellation. It honours the 33-year date counted from original possession. Older leases move to a staggered transition. It refunds the extension premium. It pays for buildings where the law requires it. It protects performing mortgages. It publishes the rules and gives the sitting operator a fair chance to bid. It does not impose retroactive criminal liability. It requires counsel's review before implementation.
 
 The reform is designed to keep the investment and change the term. It is not designed to punish investors. If it cannot keep the investment, it has failed.
 
@@ -698,13 +823,17 @@ The reform is designed to keep the investment and change the term. It is not des
 
 This paper would be wrong if:
 
-- 33-year leases cannot be financed at a reasonable cost, even with the safeguards in Action 3;
+- 33-year leases cannot be financed at a reasonable cost, even with the safeguards in Action 4;
 - the refund cannot be paid without a fiscal crisis;
 - the register cannot be built without exposing ordinary families to harm;
 - the holding tax falls mainly on modest family plots rather than large holders;
 - the transition causes more resort closures and job losses than the current system;
 - the constitutional amendment becomes a cover for a political purge;
-- the new commission is captured by the same interests it is meant to oversee.
+- the new commission is captured by the same interests it is meant to oversee;
+- unit owners are left to bear the loss while developers are refunded;
+- buildings compensation becomes an unfunded liability;
+- the transition is so fast that it shocks the resort sector, or so slow that grandfathering makes repeal impossible;
+- the cap stays foreign-only, so a Maldivian-owned resort can still hold a 99-year lease. That is a real gap. The campaign should publish the case for extending the cap to all new commercial state leases, while exempting family homes and citizen freehold.
 
 These are not rhetorical caveats. They are tests. The monitoring section sets out how the public can check them.
 
@@ -732,6 +861,9 @@ The reform should be judged on results, not on speeches. The government should p
 | Enforcement | Investigations, prosecutions, recoveries | Published annually |
 | Revenue | Rent, revenue share, resale levy, tax | Published quarterly |
 | Fiscal | Refund and implementation cost against budget | Published annually |
+| Unit owners | Units truncated without compensation | Zero |
+| Buildings | Re-tender clearing-house payments and failed-tender contingency | Published annually |
+| Courts | Enforcement and compensation cases resolved | Published quarterly |
 | Public trust | Independent survey on fairness and transparency | Annual |
 
 The dashboard should be published in Dhivehi and English, with open data and a map. It should be audited by the Auditor General and reviewed by the Majlis.
@@ -746,50 +878,80 @@ The government should publish a baseline within 90 days: the number of foreign l
 
 ## 12. What you can do
 
-**Citizens.** Ask every candidate for the Majlis and the presidency to sign a 33-year pledge: no foreign lease above 33 years, no reset, a public register and a fair refund. Check the register when it is published. Report a missing lease, a false owner or a blocked beach. Use the Right to Information Act to request the Ras Malé contract, the extension fees and the valuations. Support local farmers and fishers in land decisions. Vote in local referendums on community land. Do not turn a land argument into an attack on foreigners or a particular community. The target is the rule, not the person.
+**Citizens.** Ask every candidate for the Majlis and the presidency to sign a 33-year pledge: no foreign lease above 33 years, no reset, a public register and a fair refund. Submit or support the five committee amendments. Check the register when it is published. Report a missing lease, a false owner or a blocked beach. Use the Right to Information Act to request the Ras Malé contract, the extension fees and the valuations. Support local farmers and fishers in land decisions. Vote in local referendums on community land. Do not turn a land argument into an attack on foreigners or a particular community. The target is the rule, not the person.
 
-**Parliamentarians.** Support the constitutional amendment to 33 years and the referendum lock. Demand the publication of every large lease before ratification. Support the open register, the land integrity audit and the inheritance rule. Vote for the holding tax, with the family-home exemption and the reliefs. Require an annual report from the National Land Commission.
+**Parliamentarians.** Move the committee amendments: delete the reset; delete the clause that lets unit rights survive the head lease; add tender, independent valuation and publication; cap new commercial state leases at 33 years; open the register and audit the 54. Support the constitutional amendment and the referendum lock, and budget for the referendum. Demand the publication of every large lease before ratification. Vote for the holding tax, with the family-home exemption and the reliefs. Require an annual report from the National Land Commission.
 
 **Island councils.** Pass resolutions protecting community land, beaches and public access. Request a local referendum before any community land is leased. Help residents register inherited land during the amnesty. Publish a local lease-expiry calendar.
 
-**Journalists and researchers.** Use the register to check who owns what. Ask for the extension fee, the valuation and the beneficial owner of every large lease. Compare the net present value of a 99-year deal with a 33-year deal. Report the refund and the re-tender, not only the announcement.
+**Journalists and researchers.** Use the register to check who owns what. Ask for the extension fee, the valuation and the beneficial owner of every large lease. Compare the net present value of a 99-year deal with a 33-year deal. Publish RTI refusals and the committee votes. Report the refund and the re-tender, not only the announcement.
 
-**Investors.** Ask for a 33-year lease, a published contract and a fair transition. Do not ask for a reset, a freehold or a secret side letter. Those terms are not durable in a democracy. Use the Lease Conversion Facility. A bankable 33-year project is better than a 99-year project that is politically contested.
+**Investors.** Ask for a 33-year lease, a published contract and a fair transition. Ask for the unit end date to be disclosed at purchase. Do not ask for a reset, a freehold or a secret side letter. Those terms are not durable in a democracy. Use the Lease Conversion Facility. A bankable 33-year project is better than a 99-year project that is politically contested.
 
 **Civil society.** Monitor the register and the commission. Provide legal aid to families facing inheritance or tax disputes. Educate the public on the difference between a lease and a sale. Build a cross-party coalition for the cap. A rule that depends on one party will not last.
 
 ---
 
-## 13. Conclusion and first 100 days
+## 13. Conclusion: a campaign, not a government programme
 
 The Maldives does not need to choose between investment and sovereignty. It needs to choose between a short, public, renewable lease and a long, secret, perpetual one. The first can attract capital and keep the land. The second attracts capital and loses the land.
 
 The 99-year lease was not created by one party. It was built by a series of amendments, each sold as necessary for investment, each hard to reverse. The 2015 freehold amendment and its 2019 repeal show that the Constitution can move in both directions. The rolling real-estate lease shows that a 99-year cap can be defeated without ever exceeding 99 years. The only durable answer is a constitutional 33-year cap, a referendum lock, an open register and one inheritance rule for every lease.
 
-The first 100 days should be concrete.
+But this brief is not a government programme. There is no reform government waiting to adopt it. The ruling party holds a supermajority, and the Real Estate Bill is in committee, with review due on 7 December and the session extended to 15 December. The realistic sequence is a campaign, not a decree.
 
-**Table 12. First 100 days**
+### Phase 1: the committee fight, now
+
+The bill is the immediate target. Five demands fit on one card:
+
+1. **Publish the Ras Malé agreement and the independent valuation before any ratification.**
+2. **Delete the reset, and delete the clause that lets unit rights survive the head lease.** Every unit lease must end with the head lease.
+3. **Cap new foreign commercial state leases at 33 years, with open tender, independent valuation and no free land. Publish the case for extending the cap to all new commercial state leases.**
+4. **Open the land register, audit the 54 leases, and publish the beneficial owners.**
+5. **Ask every candidate to sign the 33-year pledge: no foreign lease above 33 years, no reset, a public register, a fair refund.**
+
+The committee amendments are the highest-leverage edit in the whole campaign. Once thousands of units are sold, repeal becomes politically harder. The race against grandfathering is real. The bill stage matters more than the constitutional moonshot.
+
+### Phase 2: build the coalition
+
+- Publish a shadow lease inventory from public sources: who holds what, for how long, and what was paid.
+- Ask every candidate for the 2028 and 2029 elections to sign the pledge.
+- Hold town halls in Malé, Hulhumalé, Addu and the atolls.
+- File RTI requests for the agreement, the valuation and the extension fees. If they are refused, publish the refusal. "We asked. They said no." is a campaign story.
+- Keep the cross-party framing: 39 of 54 under Solih, the practice began under Yameen. The ratchet, not the party.
+
+### Phase 3: entrench the rule
+
+The constitutional cap is the long game. It needs three quarters of the Majlis. It also needs a referendum, because the 2024 Sixth Amendment added a fourth clause to Article 262(b) requiring a referendum for any change to Article 262(b) itself. There is recent precedent: a referendum was decreed in February 2026 for a different constitutional amendment. The campaign should budget for that vote.
+
+The sequencing is deliberate. Pass the ordinary-law transparency package first: the register, the audit, the publication rule. Those are achievable without three quarters. Then use the evidence and the public support to win the constitutional cap and the referendum lock. Do not pretend that an ordinary law is permanent. It can be repealed. But it is better than nothing, and it builds the record for the larger fight.
+
+### The campaign's first 100 days
+
+**Table 12. The campaign's first 100 days**
 
 | Day | Action |
 |---|---|
-| 1 | Publish every existing foreign lease, extension fee and side letter. Impose a moratorium on new foreign leases above 33 years until the law passes. |
-| 15 | Appoint an interim Land Transition Team and a drafting committee with counsel, councils, farmers, investors and civil society. |
-| 30 | Introduce the constitutional amendment, the Land Tenure and Lease Transparency Bill, the Land Register Bill and the holding-tax Bill. |
-| 45 | Publish the baseline: leases by term, parcels, fees, rent, tax base and access complaints. |
-| 60 | Launch the open-register beta on OneMap. Publish the first 100 largest leases. |
-| 75 | Publish the refund schedule and the Lease Conversion Facility rules. |
-| 90 | Publish the first quarterly dashboard and the 30-year lease-expiry calendar. Open the amnesty for small family plots. |
-| 100 | Report to the Majlis on progress, risks and the first conversions. |
+| 1 | Publish the five demands and the 33-year pledge. File RTI requests for the Ras Malé agreement, valuation and extension fees. |
+| 15 | Submit committee amendments to delete the reset and the unit-rights-survive clause, and to add tender, valuation and publication. |
+| 30 | Publish the shadow lease inventory from public sources. Hold the first town hall. |
+| 45 | Publish a plain-language explainer and a Dhivehi social-card layer. Ask every MP on the committee to state their position. |
+| 60 | Launch a public register prototype using public records. Publish the first 100 largest leases. |
+| 75 | Publish the first public audit of the 54 leases: dates, fees, owners and beneficial owners. |
+| 90 | Publish the referendum campaign plan and the first candidate pledges. |
+| 100 | Report publicly on what was published, what was refused, and who signed. |
 
-**Within 12 months.** The constitutional amendment is voted on. The register covers the largest leases. The first refunds are paid. The first 99-year leases are converted. The valuation office is operating. The inheritance rule is in force.
+**Within 12 months.** The committee fight is decided. The public register prototype is live. A cross-party coalition and a candidate pledge list are in place. The first RTI refusals are in the public record.
 
-**Within 24 months.** The register covers all state land and all foreign leases. The holding tax is collecting. The first vacant state land is reallocated. The first re-tenders are completed.
+**Within 24 months.** The ordinary-law transparency package is drafted and campaigned for. The 2028/2029 candidates have taken positions. The public knows the 54 leases by name.
 
-**Within 36 months.** The transition is substantially complete. The commission publishes its first full audit. The public can see who owns what, for how long, and on what terms.
+**Within 36 months.** The constitutional campaign is ready: a draft amendment, a referendum plan, a coalition and a public mandate. The cap is no longer a technical proposal. It is a public demand.
 
 The test is simple. A young Maldivian family should be able to get land without buying it from someone who bought it to hoard. A farmer's child should be able to inherit the farm and keep farming. A resort investor should be able to build, operate, borrow and earn a fair return for 33 years. A citizen should be able to walk to the beach. And the land should still be Maldivian when the lease ends.
 
 That is what it means to buy back our lands: not with money, but with law.
+
+---
 
 ## Annex A — Evidence ledger and verification requests
 
@@ -799,7 +961,7 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 |---|---|---|---|---|
 | 1 | The Constitution prohibits foreign ownership and caps foreign leases at 99 years | L | [1] | Verified against the constitutional text. |
 | 2 | A constitutional amendment needs three quarters of the total membership of the Majlis | L | [2] | Verified. Article 261. |
-| 3 | A referendum is required for amendments to Chapter II and specified articles, but not Article 251 | L | [2] | Verified. Article 262. The brief proposes adding Article 251. |
+| 3 | A referendum is required for amendments to Chapter II and specified articles. Article 251 is not currently on that list, but the 2024 Sixth Amendment requires a referendum for any change to Article 262(b) itself. | L | [2][33][34] | Verified. The brief proposes adding Article 251; installing that lock itself needs a referendum. |
 | 4 | Private property is inviolable and compulsory acquisition requires law, court order and fair compensation | L | [3] | Verified. Article 40. |
 | 5 | The Land Act requires land records and caps residential leases at 15 years | L | [4] | Verified against the published English translation. |
 | 6 | The Land Act allows one dwelling per island and an additional dwelling on another island under a government lease | L | [4] | Verified. Section 11(c). |
@@ -810,9 +972,9 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 | 11 | The 2015 constitutional amendment allowed foreign freehold for very large projects; it was repealed in 2019 | L | [8][30][31] | Verified by reporting. The exact terms of the amendment should be checked in the gazette. |
 | 12 | The first 99-year lease was granted in 2016 | R | [32] | Reported by the Economic Minister. The lease register should confirm the date. |
 | 13 | 54 resorts have been leased for 99 years since 2016; 39 (about 72 per cent) were under President Solih | R | [11][32] | Reported by the Economic Minister. The figure needs a lease-by-lease audit. |
-| 14 | The Real Estate Bill proposes 99-year integrated zones of at least 200 hectares and USD 1 billion | R | [10][11][32] | Reported consistently. The bill text should be checked. |
+| 14 | The Real Estate Bill proposes 99-year integrated zones of at least 200 hectares and USD 1 billion. It is in committee, with review due 7 December and the session extended to 15 December. | R | [10][11][32][12] | Reported consistently. The bill has not passed; use the committee text, not "as passed". |
 | 15 | The bill uses a surrender-and-regrant model that can restart the 99-year term on resale | R | [10] | Reported. The bill text and the regulations should be checked. |
-| 16 | The bill has a 25 per cent per-country cap and a 4 per cent lease registration fee | R | [10] | Reported. The bill text should be checked. |
+| 16 | The bill has a 25 per cent per-zone cap on land held by nationals of any one country, and a 4 per cent lease registration fee | R | [10] | Reported. The bill text should be checked. |
 | 17 | The bill's 10 per cent state share is described as a land premium by Atoll Times and as 10 per cent of net income by Mihaaru | R | [10][32] | The definitions differ. This is a verification gap; do not quote a single figure until the bill text is read. |
 | 18 | The Ras Malé/Eagle Hills deal covers 500 hectares of the 1,009-hectare reclamation | R | [9][14] | Reported. The contract has not been published. |
 | 19 | The reported terms include a 99-year lease, no acquisition fee or rent, a 10 per cent revenue share, a 4 per cent transfer fee and 5,000 flats | R | [9][15] | Reported. The contract and the valuation have not been published. |
@@ -822,8 +984,8 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 | 23 | About 0.3 per cent of the Maldives' 90,000 km² surface area is dry land; UNDP says less than 1 per cent | R | [8][26] | Reported. The exact figure depends on the definition of land and reef. |
 | 24 | The Maldives has about 298 km² of land area | R | [27] | World Bank estimate. Use as an order of magnitude. |
 | 25 | At a 5 per cent discount rate, a 99-year lease is worth about 99 per cent of freehold value; a 33-year lease about 80 per cent | A | Author's calculation | Standard present-value formula. Not a market valuation. |
-| 26 | The refund range is USD 270–540 million if 54 leases paid USD 5–10 million each | A | [11][6][7] | Planning arithmetic. The actual fees must be audited. No interest is included. |
-| 27 | The 2015 GMR airport cancellation cost about USD 271 million | R | [14] | Reported. Use as a cautionary precedent, not a precise fiscal estimate. |
+| 26 | The refund range is USD 270–540 million if 54 leases paid USD 5–10 million each. The central band is USD 350–400 million. The 99-year premium is refunded in full; earlier extension fees are refunded for the cancelled years only. | A | [11][6][7][29][35] | Planning arithmetic. The actual fees must be audited. No interest is included. Instalment defaulters never completed the extension; their paid amounts are offset against future rent. |
+| 27 | The GMR airport contract was cancelled in December 2012; the state paid a USD 271 million arbitration award in 2016. | R | [37] | Verified by contemporaneous reporting. Use as a cautionary precedent, not a precise fiscal estimate. |
 | 28 | Thailand caps registered land leases at 30 years; foreigners cannot own land | L | [21] | Verified by Thai Land Code commentary. Counsel should check the current text. |
 | 29 | China's urban land is state-owned; land-use rights are 70 years residential, 50 industrial and 40 commercial | L | [22] | Verified by commentary and the Interim Regulations. The renewal rules are complex. |
 | 30 | Malaysia allows leasehold of up to 99 years, but the land is state land and foreign acquisition is controlled | L | [23] | Verified. The brief does not claim Malaysia has a short-lease rule. |
@@ -832,19 +994,32 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 | 33 | Agricultural land is governed by separate allocations, council practice and ministry programmes, not a single inheritance statute | A | [4][28] | The Land Act does not create a uniform agricultural inheritance regime. Counsel should map the applicable statutes before drafting. |
 | 34 | The holding tax rates of 1%, 2% and 3%, the MVR 3 million threshold and the reliefs are proposals | A | This brief | Policy proposal, not a verified law or forecast. |
 | 35 | The 33-year cap is a proposal; the current constitutional maximum is 99 years | A | [1] | Policy proposal. It requires a constitutional amendment or an ordinary law, depending on the route. |
+| 36 | The 2024 Sixth Amendment amended Article 251(c) on foreign military use and added a fourth clause to Article 262(b) requiring a referendum for changes to Article 262(b) itself | L | [33][34] | Verified by the President's Office and ConstitutionNet. The consolidated text should be obtained before drafting. |
+| 37 | The published extension fee schedule is USD 5m/5.5m/6m for 50-to-99 years inside a window, USD 10m outside; 50-to-70 is USD 2.5m; 50-to-75 is USD 3m; shorter extensions are USD 100k–200k per year. The 16th Amendment window closed on 5 June 2026. | L | [29][35] | Verified by CTL Strategies and Yameen & Associates. The 16th Amendment text should be checked. |
+| 38 | The Ras Malé reclamation is now estimated at about USD 330m for 1,009 hectares, with earlier estimates of USD 500–700m; 500 hectares is about USD 160m at the current estimate | R | [36] | Reported by the Housing Minister. The contract values should be obtained via RTI. |
+| 39 | The government repaid more than USD 1 billion in foreign debt in 2026 | R | [9] | Reported by the Housing Minister. Use as a comparison, not as free fiscal space. |
+| 40 | The Real Estate Bill has not passed; no units have been sold under it | R | [10][12] | Reported. The committee text and the parliamentary record should be checked. |
+| 41 | Renewal after genuine expiry is by open competitive tender; the incumbent may bid; there is no automatic renewal, option or matching right | A | This brief | Policy proposal. It resolves the tension between the 33-year cap and a fair re-tender. |
+| 42 | A referendum was decreed in February 2026 for a different constitutional amendment | R | [38] | Verified by ConstitutionNet. Use as a precedent for the referendum timetable, not as a guarantee. |
+| 43 | The 5,000 Hulhumalé flats are reported to cost USD 400–500m, deducted from the state revenue share | R | [9] | Reported by the Housing Minister. The contract and cost should be obtained via RTI. |
 
 **Verification requests.**
 
 1. Obtain the full Ras Malé/Eagle Hills agreement and all annexes.
-2. Obtain the Real Estate Business Bill as passed by the Majlis, with the committee amendments.
+2. Obtain the Real Estate Business Bill as reported by the committee, with the committee amendments. It has not passed.
 3. Obtain the lease-by-lease list of the 54 resorts granted or extended to 99 years, with dates and fees.
 4. Obtain the gazette text of the 2015 Tourism Act amendment and the 2015 constitutional amendment.
-5. Obtain counsel's opinion on Article 40, the Tourism Act, the Land Act, inheritance and investment treaties.
+5. Obtain counsel's opinion on Article 40, the Tourism Act, the Land Act, inheritance, the 2024 Sixth Amendment, unit-owner compensation and investment treaties.
 6. Obtain the Land Act consolidation and any agricultural land statutes.
 7. Obtain the current OneMap/land registry data specification and the public-access rules.
 8. Obtain the valuation methodology used for resort land rent and the Ras Malé land.
 9. Obtain the official record of the 33-year original resort lease, if it exists.
 10. Obtain the current text of the Public Referendum Act and the local-government rules for community land.
+11. Obtain the consolidated Constitution as amended to 2024, including the Sixth Amendment.
+12. Obtain the 16th Amendment to the Tourism Act and the 13th Amendment fee schedule.
+13. Obtain the Ras Malé reclamation contract values and the 5,000-flat cost via RTI.
+14. Obtain the committee text of the Real Estate Bill and the parliamentary record for 7–15 December.
+15. Archive every source URL; Maldives Insight was reachable at the time of writing, but all news links should have an archive copy.
 
 ---
 
@@ -858,11 +1033,15 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 
 > A foreign party shall not receive a lease of, or be given in any other way, any part of the territory of the Maldives for a period exceeding thirty-three years.
 
-**New Article 251(c) or a new clause.** Add an anti-reset rule:
+**New Article 251(d).** Add an anti-reset rule, after the existing Article 251(c) on foreign military use:
 
-> The total period for which a foreign party may hold, control or benefit from a lease of any part of the territory of the Maldives shall not exceed thirty-three years from the date the land was first leased or granted to a foreign party, regardless of any transfer, renewal, sublease, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device.
+> The total period for which a foreign party may hold, control or benefit from a lease of any part of the territory of the Maldives under a continuous tenure chain shall not exceed thirty-three years from the date possession was first granted under that chain, including statutory extensions, regardless of any transfer, renewal, sublease, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device.
 
-**Article 262(b).** Add Article 251 to the list of provisions that require a public referendum before amendment. This is the referendum lock.
+**New Article 251(e).** Add a fresh-lease rule:
+
+> Upon genuine expiry and reversion to the State, the land may be re-leased by open competitive tender for a fresh term not exceeding thirty-three years to any qualified bidder, including the former lessee. No pre-agreed renewal, option or matching right shall be granted.
+
+**Article 262(b).** Add Article 251 to the list of provisions that require a public referendum before amendment. This is the referendum lock. Note that the 2024 Sixth Amendment added a fourth clause to Article 262(b) requiring a referendum for any change to Article 262(b) itself. That means the amendment that installs this lock also requires a referendum, not only a three-quarters vote in the Majlis. The campaign must budget for that vote.
 
 **Transition clause.** The constitutional amendment should not apply retroactively to criminal liability. It should authorise an Act of the Majlis to provide for the transition, refunds, compensation and dispute resolution.
 
@@ -870,10 +1049,10 @@ The table records the load-bearing claims in the brief. Tags: **(L)** law or pol
 
 The Act should consolidate and supersede inconsistent provisions. It should include:
 
-1. **Definitions.** Foreign party; foreign-controlled entity; beneficial owner; control; lease; sublease; strata; reset; rolling lease; extension; premium; market value; vacant land; strategic land; household; primary residence; land holding tax.
-2. **Cap.** Maximum 33 years for every foreign lease, from the date of first grant. No reset. No extension. No sublease beyond the head lease.
+1. **Definitions.** Foreign party; foreign-controlled entity; beneficial owner; control; lease; sublease; strata; reset; rolling lease; extension; premium; market value; vacant land; strategic land; household; primary residence; land holding tax. "Foreign-controlled" means more than 50 per cent of shares or voting rights held by foreign parties, alone or together, or effective control through board appointment, veto rights, a management agreement, a shareholders' agreement or a nominee.
+2. **Cap.** Maximum 33 years for every foreign lease, counted from the date possession was first granted under the current continuous lease chain, including statutory extensions. No reset. No extension within that chain. After genuine expiry and reversion, a fresh lease may be awarded only by open competitive tender to any qualified bidder, including the former lessee. No pre-agreed renewal, option or matching right. No sublease beyond the head lease.
 3. **Anti-avoidance.** Look through companies, trusts, nominees, share transfers, options, management agreements and family arrangements. A change of control is a transfer. A transfer that would exceed the cap is void.
-4. **Transition.** A schedule for existing leases, refunds, compensation, mortgages and disputes. The 33-year date is calculated from the original grant or commencement.
+4. **Transition.** A schedule for existing leases, refunds, compensation, mortgages and disputes. The 33-year date is calculated from the date possession was first granted under the current continuous chain, including statutory extensions.
 5. **Register.** A public parcel-level register, with the contents, update rules, redactions, correction and appeal process, and offences for non-registration.
 6. **Inheritance.** The remaining-term rule, the citizen-heir rule, the foreign-heir divestment rule, the farm succession rule, the family-home protection and the co-ownership grace period.
 7. **Valuation.** The independent Land Valuation Office, its mandate, its annual revision power, its section-level values, its method, its appeals and its conflict-of-interest rules.
@@ -892,15 +1071,19 @@ The Act should consolidate and supersede inconsistent provisions. It should incl
 - Require the lease to state the 33-year end date and the re-tender date.
 - Repeal any provision that allows a surrender-and-regrant or a reset.
 - Confirm that a sublease or strata unit cannot outlast the head lease.
+- Repeal the section 5 tender exemption for government-invested and joint-venture islands, or require independent valuation and Majlis approval.
+- Narrow the cross-subsidy route to published categories, and publish every cross-subsidy valuation and contract.
 - Provide for the transition of existing 99-year leases.
 
 ### B.4 Real Estate Business Bill amendments
 
 - Replace the 99-year zone lease with 33 years.
 - Delete the surrender-and-regrant and the fresh 99-year term on resale or inheritance.
+- Delete the clause that lets unit rights survive the head lease. Every unit lease must end with the head lease, and the end date must be disclosed at purchase.
+- Provide that no unit already sold is truncated retroactively; if a unit is ever truncated by law, compensation flows to the unit owner, not the developer.
 - Require every zone lease, sublease and unit sale to remain within the head lease term.
 - Require a competitive tender, an independent valuation and a published contract.
-- Require at least 30 per cent Maldivian equity or 40 per cent land for Maldivian citizens, and a 25 per cent per-country cap.
+- Require at least 30 per cent Maldivian equity or 40 per cent land for Maldivian citizens, and a 25 per cent per-zone cap on land held by nationals of any one country.
 - Require a public register of every unit, owner, beneficial owner, lease term and transfer.
 - Require a climate and environmental assessment.
 - Remove any provision that allows a pre-existing proposal to bypass tender.
@@ -931,17 +1114,21 @@ The Act should consolidate and supersede inconsistent provisions. It should incl
 
 ### B.7 Transition and compensation
 
-- A statutory schedule for every affected lease.
-- A refund of the documented extension premium only, with no interest.
+- A statutory schedule for every affected lease, with the chain-start date and the 33-year date.
+- A refund of the 99-year extension premium in full, with no interest; earlier extension fees refunded for the cancelled years only.
 - A choice of cash, bond or rent credit.
-- A 10-year transition for leases already past 33 years.
-- Compensation for the depreciated value of buildings where the law requires it.
+- A staggered 10-15 year transition for leases already past 33 years, by cohort, to avoid a simultaneous re-tender of the resort sector.
+- Compensation for the depreciated value of buildings where the law requires it, using the Tourism Act clearing house: incoming lessee pays the state under section 11(b); the state pays the outgoing lessee under section 7(b); waiver if the incumbent wins under section 7(c).
+- A capped, published contingent liability for failed tenders.
+- No retroactive truncation of units already sold; if a unit is ever truncated by law, compensation flows to the unit owner, not the developer.
 - Protection for performing mortgages.
 - An independent Lease Transition Tribunal.
 - A published valuation method.
 - A bar on secret settlements.
 - A recovery route for unlawful payments.
-- A clear rule that the transition does not create a new 99-year term.
+- A clear rule that the transition does not create a new 99-year term, but a fresh lease may be awarded by open tender after genuine expiry.
+- A rule that the resale levy is credited against the Land Act 15% transfer tax and any zone fee, so the same sale is not taxed three times.
+- Counsel's confirmation that the compensation base is consistent with Article 40 and the Shariah shares of the heirs.
 
 ### B.8 Data protection and privacy
 
@@ -957,11 +1144,12 @@ The Act should consolidate and supersede inconsistent provisions. It should incl
 
 Counsel should advise on:
 
-- the constitutional amendment procedure and the referendum lock;
+- the constitutional amendment procedure and the referendum lock, including the 2024 Sixth Amendment rule that a change to Article 262(b) itself needs a referendum;
 - whether the 33-year cap can be applied to existing leases, and on what compensation;
 - the interaction with Article 40, the Tourism Act, the Land Act and the inheritance law;
 - the risk of investor-state arbitration and treaty claims;
-- the treatment of foreign heirs, foreign spouses and minors;
+- the treatment of foreign heirs, foreign spouses and minors, including the compensation base and the Shariah shares;
+- the protection of unit owners who have already bought a leasehold;
 - the tax's consistency with property rights and Shariah inheritance;
 - the data-protection and privacy rules;
 - the anti-avoidance and look-through rules;
@@ -984,25 +1172,29 @@ Counsel should advise on:
 
 > (b) A foreign party shall not receive a lease of, or be given in any other way, any part of the territory of the Maldives for a period exceeding thirty-three years.
 >
-> (c) The total period for which a foreign party may hold, control or benefit from a lease of any part of the territory of the Maldives shall not exceed thirty-three years from the date the land was first leased or granted to a foreign party, regardless of any transfer, renewal, sublease, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device.
+> (c) [Retain the existing Article 251(c) on foreign military use, as amended by the Sixth Amendment in 2024. Insert the current text here.]
 >
-> (d) For the purposes of this Article, a Maldivian company, trust or other entity that is controlled by a foreign party is a foreign party. Control may be established by shareholding, voting rights, profit share, board control or any other arrangement.
+> (d) The total period for which a foreign party may hold, control or benefit from a lease of any part of the territory of the Maldives under a continuous tenure chain shall not exceed thirty-three years from the date possession was first granted under that chain, including statutory extensions, regardless of any transfer, renewal, sublease, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device.
 >
-> (e) No part of the territory of the Maldives shall be used for foreign military purposes without the approval of a majority of the total membership of the People's Majlis.
+> (e) Upon genuine expiry and reversion to the State, the land may be re-leased by open competitive tender for a fresh term not exceeding thirty-three years to any qualified bidder, including the former lessee. No pre-agreed renewal, option or matching right shall be granted.
+>
+> (f) For the purposes of this Article, a Maldivian company, trust or other entity that is controlled by a foreign party is a foreign party. Control may be established by shareholding, voting rights, profit share, board control or any other arrangement.
+
+This renumbers around the existing Article 251(c), as amended by the Sixth Amendment in 2024. Counsel must check the consolidated text before drafting.
 
 **Proposed Article 262(b) addition:**
 
 > 4. Article 251 (prohibition of foreign ownership, the 33-year lease limit and the anti-reset rule).
 
-This would require a public referendum before any future increase in the lease cap.
+This would require a public referendum before any future increase in the lease cap. Note that the 2024 Sixth Amendment already added a fourth clause to Article 262(b), requiring a referendum for any change to Article 262(b) itself. The amendment that installs this lock therefore also requires a referendum, not only a three-quarters vote in the Majlis.
 
 ### C.2 Land Tenure and Lease Transparency Act — core clauses
 
 **Cap:**
 
-> 1. A foreign party shall not hold a lease of any part of the territory of the Maldives for a period exceeding thirty-three years from the date of first grant.
+> 1. A foreign party shall not hold a lease of any part of the territory of the Maldives for a period exceeding thirty-three years from the date possession was first granted under the current continuous lease chain, including statutory extensions.
 >
-> 2. No lease, sublease, renewal, transfer, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device may extend the total period of foreign control beyond thirty-three years.
+> 2. No lease, sublease, renewal within a continuous tenure chain, transfer, inheritance, share transfer, trust, nominee arrangement, surrender-and-regrant, development agreement or other device may extend the total period of foreign control beyond thirty-three years. After genuine expiry and reversion, a fresh lease may be awarded by open competitive tender to any qualified bidder, including the former lessee. No pre-agreed renewal, option or matching right shall be granted.
 >
 > 3. A provision that purports to extend the period beyond thirty-three years is void.
 
@@ -1010,11 +1202,11 @@ This would require a public referendum before any future increase in the lease c
 
 > 4. A lease held by a Maldivian company, trust or other entity that is controlled by a foreign party is a foreign lease.
 >
-> 5. Control is established by shareholding, voting rights, profit share, board control, a shareholders' agreement or any other arrangement that gives a foreign party effective control.
+> 5. More than 50 per cent of shares or voting rights held by foreign parties, alone or together, is control. A lower shareholding can also be control if the facts show effective control through board appointment, veto rights, a management agreement, a shareholders' agreement or a nominee.
 
 **Transition:**
 
-> 6. An existing foreign lease with a term longer than thirty-three years is reduced to thirty-three years from the date of first grant.
+> 6. An existing foreign lease with a term longer than thirty-three years is reduced to thirty-three years from the date possession was first granted under the current continuous lease chain, including statutory extensions.
 >
 > 7. The lessee may continue to occupy and use the land until the thirty-three-year date.
 >
@@ -1066,7 +1258,7 @@ This would require a public referendum before any future increase in the lease c
 >
 > 3. A foreign heir must transfer the lease to a qualified Maldivian person or entity within twelve months. If the heir does not, the lease ends and the state pays compensation for the depreciated value of buildings.
 >
-> 4. An active farming heir has a first right to renew the farm lease at re-tender. If no heir farms, the land is re-tendered to an active farmer, with compensation for improvements.
+> 4. An active farming heir has priority under published active-farmer criteria at re-tender. This is a priority in the allocation, not a matching right in a foreign tender. If no heir farms, the land is re-tendered to an active farmer, with compensation for improvements.
 >
 > 5. A family home inherited by a citizen heir is protected from forced sale. The primary-residence exemption and the reliefs apply.
 >
@@ -1114,20 +1306,28 @@ All URLs were accessed on 5 December 2026. Where a source is a news report, the 
 30. **Reuters**, "Maldives parliament repeals law allowing foreign land ownership," 2019. https://www.reuters.com/article/world/maldives-parliament-repeals-law-allowing-foreign-land-ownership-idUSKCN1RU0MY/
 31. **Maldives Independent**, "Foreign freeholds amendment repealed from Constitution," 2019. https://maldivesindependent.com/politics/foreign-freeholds-amendment-repealed-from-constitution-144895
 32. **Mihaaru**, "Former government had leased 39 places for 99 years: Saeed" (translated from Dhivehi), 3 December 2026. https://mihaaru.com/business/163432
+33. **The President's Office**, "President ratifies Sixth Amendment to the Constitution of Maldives," 20 November 2024. https://presidency.gov.mv/Press/Article/32225
+34. **ConstitutionNet**, "In the Maldives, constitution is amended to require a referendum to change public opinion clause," 21 November 2024. https://constitutionnet.org/news/maldives-constitution-amended-require-referendum-change-public-opinion-clause
+35. **Yameen & Associates**, "Extending a resort lease to 99 years," last verified 8 September 2026 (fee schedule; 16th Amendment window). https://www.yameenandassociates.com/resort-acquisitions/lease-extension-99-years/
+36. **Atoll Times**, "Ras Malé reclamation cost reduced to $330 million, says minister," 9 November 2026. https://atolltimes.mv/post/business/17653
+37. **SunOnline**, "State settles USD 271 million in compensation to GMR," 2016. https://english.sun.mv/40798
+38. **ConstitutionNet**, "In the Maldives, referendum set for constitutional amendment on simultaneous elections," 17 February 2026. https://constitutionnet.org/news/maldives-referendum-set-constitutional-amendment-simultaneous-elections
 
 **Notes on sources.**
 
 - The Constitution and the Land Act are the primary legal sources. The Tourism Act is an unofficial English translation; the Dhivehi text and the amendments should be checked.
-- The Real Estate Business Bill was not available in full at the time of writing. The description relies on consistent reporting across Atoll Times, Maldives Insight and Mihaaru. The bill text and committee amendments must be read before quoting clause numbers.
-- The Ras Malé/Eagle Hills contract has not been published. The terms in this brief are reported terms. The brief does not treat them as verified contract terms.
+- The Real Estate Business Bill was not available in full at the time of writing. It is in committee, with review due 7 December and the session extended to 15 December. The description relies on consistent reporting across Atoll Times, Maldives Insight and Mihaaru. The committee text must be read before quoting clause numbers.
+- The Ras Malé/Eagle Hills contract has not been published. The terms in this brief are reported terms. The brief does not treat them as verified contract terms. File RTI requests for the agreement, the valuation and the extension fees, and publish any refusal.
+- Maldives Insight was reachable at the time of writing. Every news URL should have an archive copy before the campaign relies on it.
+- The 2024 Sixth Amendment and the consolidated Constitution must be checked before drafting. The 16th Amendment to the Tourism Act and the 13th Amendment fee schedule must also be checked.
 - The comparative law sources are secondary. They are used for orientation, not as legal advice on foreign jurisdictions.
 - Where a figure is the author's calculation, it is marked (A) in Annex A and in the text.
 
 ---
 
----
-
 ## Version history and corrections
+
+**v1.2 — 5 December 2026.** Response to a detailed peer review. Fixes the renewal doctrine: the cap bars resets within a continuous tenure chain, but a fresh lease may be awarded by open tender after genuine expiry, with the incumbent allowed to bid and no pre-agreed renewal or matching right. Defines the original grant as the start of the current continuous chain. Adds the cost of buying back the land (Section 9A), including the fee schedule, the 54-lease cohort, the 70/75-year cohorts, the USD 350–400m central estimate, the USD 1bn debt-repayment comparison, the no-interest haircut, unit-owner protection and the buildings clearing house. Corrects the GMR date and settlement, the projection range, the 22,000-applicant claim, the bill status, the escrow wording and the per-zone 25% cap. Updates the constitutional drafting for the 2024 Sixth Amendment and the Article 262(b) referendum lock. Reframes the first 100 days as a campaign plan.
 
 **v1.1 — 5 December 2026.** Plain-language rewrite for lay readers and politicians. Adds a short introduction, a reader's guide, "What this means for you" and "Questions people ask". Regroups the twelve measures under seven actions. Moves the detailed legal material and most numbered citations to the annexes. Corrects the discount table and a few wording points. The proposals are unchanged from v1.0.
 
